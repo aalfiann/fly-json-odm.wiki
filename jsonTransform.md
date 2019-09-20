@@ -243,7 +243,7 @@ var baseMap = {
     operate: [
         {
             'run': function(ary) { 
-            	return DataTransform({list:ary}, nestedMap).transform();
+            	return nosql.jsonTransform({list:ary}, nestedMap).make();
             }, 
             'on': 'mysubitems'
         }

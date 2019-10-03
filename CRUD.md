@@ -1,0 +1,103 @@
+### Example Data
+```javascript
+var data2 = [
+    {id:1,address:'bandung',email:'a@b.com'},
+    {id:2,address:'jakarta',email:'c@d.com'},
+    {id:3,address:'solo',email:'e@f.com'},
+    {id:4,address:'solo, balapan',email:'g@h.com'},
+    {id:5,address:'surabaya',email:'i@j.com'}
+];
+
+var data2insert = [
+    {id:6,address:'madiun',email:'madiun@yahoo.com'},
+    {id:7,address:'malang',email:'malang@gmail.com'}
+];
+
+var data2update = [
+    {id:3,address:'solo',email:'solo@yahoo.com'},
+    {id:4,address:'solo, balapan',email:'balapan@gmail.com'}
+];
+
+var data2modify = [
+    {id:3,email:'solo@yahoo.com',about:'I was born in solo'},
+    {id:4,email:'balapan@gmail.com',about:'Balapan city is the best',located:'Central Java'}
+];
+```
+
+### Insert
+```javascript
+var data = nosql.set(data2)
+  .insert({
+    id:6,
+    address:'madiun',
+    email:'i@j.com'
+  })
+  .exec();
+console.log(data);
+```
+
+### Insert Multiple
+```javascript
+var data = nosql.set(data2)
+  .insertMany(data2insert)
+  .exec();
+console.log(data);
+```
+
+### Update
+```javascript
+var data = nosql.set(data2)
+  .update('id',5,{
+    address:'ponorogo',
+    email:'xxx@gmail.com'
+  })
+  .exec();
+console.log(data);
+```
+
+### Update Multiple
+```javascript
+var data = nosql.set(data2)
+  .updateMany('id',data2update)
+  .exec();
+console.log(data);
+```
+
+### Modify
+```javascript
+var data = nosql.set(data2)
+  .modify('id',5,{
+    address:'ponorogo',
+    email:'xxx@gmail.com',
+    about:'Just ordinary programmer'
+  })
+  .exec();
+console.log(data);
+```
+
+### Modify Multiple
+```javascript
+var data = nosql.set(data2)
+  .modifyMany('id',data2modify)
+  .exec();
+console.log(data);
+```
+
+### Delete
+```javascript
+var data = nosql.set(data2)
+  .delete('id',5).exec();
+console.log(data);
+```
+
+### Delete Multiple
+```javascript
+var data = nosql.set(data2)
+  .deleteMany('id',[5,2])
+  .exec();
+console.log(data);
+```
+
+**Note**  
+- `insert()`, `update()`, `modify()` and `delete()` operations above is for single row data.
+- `update()` and `modify()` will act like `append` so the order will be changed.

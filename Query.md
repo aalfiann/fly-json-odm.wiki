@@ -1,6 +1,39 @@
 ##### Query
 Below here is the example how you can use your logic as similar when you created `SQL Query` with `fly-json-odm`.
 
+###### Example Data
+```javascript
+var data1 = [
+    {user_id:1,name:'budi',age:10},
+    {user_id:5,name:'wawan',age:20},
+    {user_id:3,name:'tono',age:30}
+];
+
+var data2 = [
+    {id:1,address:'bandung',email:'a@b.com'},
+    {id:2,address:'jakarta',email:'c@d.com'},
+    {id:3,address:'solo',email:'e@f.com'},
+    {id:4,address:'solo, balapan',email:'g@h.com'},
+    {id:5,address:'surabaya',email:'i@j.com'}
+];
+
+var data3 = [
+    {id:1,bio:'I was born in bandung',phone:'a@b.com'},
+    {id:2,bio:'I was born in jakarta',phone:'c@d.com'},
+    {id:3,bio:'I was born in solo',phone:'e@f.com'},
+    {id:4,bio:'I was born in semarang',phone:'g@h.com'},
+    {id:5,bio:'I was born in surabaya',phone:'i@j.com'}
+];
+
+var data4 = [
+    {brand:'Audi',color:'black',stock:32},
+    {brand:'Audi',color:'white',stock:76},
+    {brand:'Ferarri',color:'red',stock:8},
+    {brand:'Ford',color:'white',stock:49},
+    {brand:'Peugot',color:'white',stock:23}
+];
+```
+
 ###### - Basic
 
 - **Select + Where**

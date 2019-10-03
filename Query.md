@@ -2,6 +2,7 @@
 Below here is the example how you can use your logic as similar when you created `SQL Query` with `fly-json-odm`.
 
 ###### Example Data
+All example at here will use this example data json.
 ```javascript
 var data1 = [
     {user_id:1,name:'budi',age:10},

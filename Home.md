@@ -44,6 +44,7 @@ nosql.promisify((builder) => {return builder}).then((table) => {
 ```
 **Note:**
 - Structure Data Table JSON must be an `Array` which is contains `Object` like example above.
+- `fly-json-odm` is synchronous as default.
 
 ---
 ### Main Method

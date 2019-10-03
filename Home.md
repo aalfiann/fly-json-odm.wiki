@@ -19,6 +19,7 @@ const FlyJson = require('fly-json-odm');
 
 var nosql = new FlyJson();
 
+// example data json
 var data = [
     {user_id:1,name:'budi',age:10},
     {user_id:5,name:'wawan',age:20},
@@ -39,6 +40,8 @@ nosql.promisify((builder) => {return builder}).then((table) => {
   console.log(result);
 });
 ```
+**Note:**
+- Structure Data Table JSON must be an `Array` which is contains `Object` like example above.
 
 ---
 ### Main Method

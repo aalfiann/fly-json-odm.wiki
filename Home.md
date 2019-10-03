@@ -1,7 +1,7 @@
 Welcome to the fly-json-odm wiki!
 
 ## Table of Content
-- [Getting Started](https://github.com/aalfiann/fly-json-odm/wiki/Getting-Started)
+- [Getting Started](#getting-started)
 - [CRUD](https://github.com/aalfiann/fly-json-odm/wiki/CRUD)
 - [Transform](https://github.com/aalfiann/fly-json-odm/wiki/jsonTransform)
 - [Query]()

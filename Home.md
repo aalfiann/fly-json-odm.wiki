@@ -1,5 +1,67 @@
 Welcome to the fly-json-odm wiki!
 
-Here is the documentation about another features in `fly-json-odm` :
+### Main Method
+- `.set(data)` - Set data table.
+- `.insert(obj)` - Insert new single object into data table.
+- `.insertMany(obj)` - Insert new multiple object into data table.
+- `.update(id,value,obj)` - Update single data object in data table.
+- `.updateMany(id,value,obj)` - Update multiple data object in data table.
+- `.modify(id,value,obj)` - Modify or Add new key for single data object in data table.
+- `.modifyMany(id,value,obj)` - Modify or Add new key for multiple data object in data table.
+- `.delete(id,value)` - Delete single data object in data table.
+- `.deleteMany(id,value)` - Delete multiple data object in data table.
+- `.select(key)` - Filter data by select name key.
+- `.where(...args)` - Filter data by where. Please see [comparison-operators](#comparison-operators).
+- `.begin()` - Beginning to build query with condition OR.
+- `.or()` - Add new OR condition.
+- `.end()` -  Ending of build query with condition OR.
+- `.clean()` - Cleanup data table and all temporary object.
+- `.join(name,data)` - Join two data table.
+- `.merge(a,b)` - Merge two data table.
+- `.on(a,b)` - Set indentifier to joining two data table.
+- `.orderBy(name,desc=false,primer)` - Sort data ascending or descending by key name (support primer function).
+- `.groupBy(name,sumField=[])` - Grouping data or with sum field (sumfield is column name).
+- `.groupDetail(name,groupName='')` - Grouping data with detail nested.
+- `.skip(size)` - Skip data by size.
+- `.take(size)` - Take data by size.
+- `.paginate(page,page_size)` - Paginate data by page and page_size.
+- `.exec()` - Return output of data table.
+- `.promisify(fn)` - Make asynchronous process with Promise.
 
-- [jsonTransform](https://github.com/aalfiann/fly-json-odm/wiki/jsonTransform)
+### Helper Method
+- `.isString(value)` - Determine value is string.
+- `.isInteger(value)` - Determine value is integer.
+- `.isBoolean(value)` - Determine value is boolean.
+- `.isArray(value)` - Determine value is array.
+- `.isObject(value)` - Determine value is object.
+- `.isEmpty(value)` - Determine value is empty.
+- `.isEmptyArray(value)` - Determine value is empty and array.
+- `.isEmptyObject(value)` - Determine object value is empty.
+- `.blockingTest(ms=1000)` - Blocking execution of code for asynchronous test.
+- `.safeStringify(value,[space])` - Safe JSON.stringify to avoid type error converting circular structure to json.
+- `.deepClone(array)` - Very safe deep clone an array.
+- `.jsonTransform(data, map)` - For restructuring and performing operations on JSON. Please see [how to use jsonTransform](https://github.com/aalfiann/fly-json-odm/wiki/jsonTransform).
+
+### Comparison Operators
+Here is the comparison operator to use with `.where(...args)`.  
+Example:  
+- `.where('address','jakarta')` - Default is `===`; Case Sensitive.
+- `.where('address','!=','jakarta')` - Case Sensitive
+- `.where('address','like','Jakarta',false)` - Case Insensitive.
+- `.where('address','regex',/[a-j/)` - Support Regex.
+
+|Name				  |Details|
+|---				  |---|
+|`=` or `==`  |Equality|
+|`===`        |Strict Equality|
+|`!=`         |Not Equals|
+|`!==`        |Strict Not Equals|
+|`>`          |Greater than|
+|`>=`         |Greater than or equal|
+|`<`          |Less than|
+|`<=`         |Less than or equal|
+|`IN`         |Checks if the value is within an array or object|
+|`NOT`        |Not Equals (same as `!=`)|
+|`LIKE`       |Search the value|
+|`NOT LIKE`   |Search the value (opposite)|
+|`REGEX`      |Regex search|

@@ -1,4 +1,3 @@
-# jsonTransform
 Sometimes instead of updating or modifying whole data json, it's better to restructuring again the json itself.  
 
 `jsonTransform` is for restructuring and performing operations on JSON.  

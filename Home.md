@@ -6,7 +6,7 @@ Welcome to the fly-json-odm wiki!
 - [Transform](https://github.com/aalfiann/fly-json-odm/wiki/jsonTransform)
 - [Query]()
 - [Join]()
-- [Comparison Operators](https://github.com/aalfiann/fly-json-odm/wiki/Comparison-Operators)
+- [Comparison Operators](#comparison-operators)
 
 ### Main Method
 - `.set(data)` - Set data table.

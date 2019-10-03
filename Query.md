@@ -1,4 +1,3 @@
-##### Query
 Below here is the example how you can use your logic as similar when you created `SQL Query` with `fly-json-odm`.
 
 ###### Example Data

@@ -4,6 +4,9 @@ Welcome to the fly-json-odm wiki!
 - [Getting Started](https://github.com/aalfiann/fly-json-odm/wiki/Getting-Started)
 - [CRUD](https://github.com/aalfiann/fly-json-odm/wiki/CRUD)
 - [Transform](https://github.com/aalfiann/fly-json-odm/wiki/jsonTransform)
+- [Query]()
+- [Join]()
+- [Comparison Operators]()
 
 ### Main Method
 - `.set(data)` - Set data table.

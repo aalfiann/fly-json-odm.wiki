@@ -53,7 +53,7 @@ nosql.promisify((builder) => {return builder}).then((table) => {
 - `.delete(id,value)` - Delete single data object in data table.
 - `.deleteMany(id,value)` - Delete multiple data object in data table.
 - `.select(key)` - Filter data by select name key.
-- `.where(...args)` - Filter data by where. Please see [comparison-operators](https://github.com/aalfiann/fly-json-odm/wiki/Comparison-Operators).
+- `.where(...args)` - Filter data by where. Please see [comparison-operators](#comparison-operators).
 - `.begin()` - Beginning to build query with condition OR.
 - `.or()` - Add new OR condition.
 - `.end()` -  Ending of build query with condition OR.

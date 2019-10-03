@@ -7,6 +7,8 @@ Welcome to the fly-json-odm wiki!
 - [Transform](https://github.com/aalfiann/fly-json-odm/wiki/jsonTransform)
 - [Comparison Operators](#comparison-operators)
 
+---
+
 ### Getting Started
 #### Install using NPM
 ```bash
@@ -86,6 +88,7 @@ nosql.promisify((builder) => {return builder}).then((table) => {
 - `.deepClone(array)` - Very safe deep clone an array.
 - `.jsonTransform(data, map)` - For restructuring and performing operations on JSON. Please see [how to use jsonTransform](https://github.com/aalfiann/fly-json-odm/wiki/jsonTransform).
 
+---
 ### Comparison Operators
 Here is the comparison operator to use with `.where(...args)`.  
 Example:  

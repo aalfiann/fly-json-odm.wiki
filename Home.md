@@ -1,5 +1,8 @@
 Welcome to the fly-json-odm wiki!
 
+## Table of Content
+- [Getting Started]()
+
 ### Main Method
 - `.set(data)` - Set data table.
 - `.insert(obj)` - Insert new single object into data table.

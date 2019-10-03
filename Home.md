@@ -1,7 +1,8 @@
 Welcome to the fly-json-odm wiki!
 
 ## Table of Content
-- [Getting Started]()
+- [Getting Started](https://github.com/aalfiann/fly-json-odm/wiki/Getting-Started)
+- [CRUD]()
 
 ### Main Method
 - `.set(data)` - Set data table.

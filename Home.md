@@ -6,7 +6,7 @@ Welcome to the fly-json-odm wiki!
 - [Transform](https://github.com/aalfiann/fly-json-odm/wiki/jsonTransform)
 - [Query]()
 - [Join]()
-- [Comparison Operators]()
+- [Comparison Operators](https://github.com/aalfiann/fly-json-odm/wiki/Comparison-Operators)
 
 ### Main Method
 - `.set(data)` - Set data table.
@@ -19,7 +19,7 @@ Welcome to the fly-json-odm wiki!
 - `.delete(id,value)` - Delete single data object in data table.
 - `.deleteMany(id,value)` - Delete multiple data object in data table.
 - `.select(key)` - Filter data by select name key.
-- `.where(...args)` - Filter data by where. Please see [comparison-operators](#comparison-operators).
+- `.where(...args)` - Filter data by where. Please see [comparison-operators](https://github.com/aalfiann/fly-json-odm/wiki/Comparison-Operators).
 - `.begin()` - Beginning to build query with condition OR.
 - `.or()` - Add new OR condition.
 - `.end()` -  Ending of build query with condition OR.

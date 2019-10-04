@@ -30,14 +30,15 @@ var data = [
 
 // Synchronous
 var result = nosql.set(data)
-  .where('user_id',5)
+  .where('age', '>', 10)
+  .orderBy('age', true)
   .exec();
 console.log(result);
 
 // Asynchronous
 nosql.promisify((builder) => {return builder}).then((table) => {
   var result = table.set(data)
-    .where('user_id',5)
+    .where('name', '==', 'wawan')
     .exec();
   console.log(result);
 });

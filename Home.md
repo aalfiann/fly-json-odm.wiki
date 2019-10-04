@@ -6,6 +6,7 @@ Welcome to the fly-json-odm wiki!
 - [Query](https://github.com/aalfiann/fly-json-odm/wiki/Query)
 - [Transform](https://github.com/aalfiann/fly-json-odm/wiki/jsonTransform)
 - [Comparison Operators](#comparison-operators)
+- [Limitation](#limitation)
 
 ---
 
@@ -114,3 +115,6 @@ Example:
 |`LIKE`       |Search the value|
 |`NOT LIKE`   |Search the value (opposite)|
 |`REGEX`      |Regex search|
+
+### Limitation
+This library was created to handle JSON for `modification`/`manipulation` only and any data will be processed and saved in memory for temporary (`On-The-Fly`). Not support for to use with any database server also we don't provide feature how to read JSON from `file`, `stream` or something like that.

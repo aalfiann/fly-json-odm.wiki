@@ -30,14 +30,14 @@ var data = [
 
 // Synchronous
 var result = nosql.set(data)
-  .where('id',5)
+  .where('user_id',5)
   .exec();
 console.log(result);
 
 // Asynchronous
 nosql.promisify((builder) => {return builder}).then((table) => {
   var result = table.set(data)
-    .where('id',5)
+    .where('user_id',5)
     .exec();
   console.log(result);
 });

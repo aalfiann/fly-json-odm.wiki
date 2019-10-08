@@ -98,7 +98,7 @@ Example:
 - `.where('address','jakarta')` - Default is `===`; Case Sensitive.
 - `.where('address','!=','jakarta')` - Case Sensitive
 - `.where('address','like','Jakarta',false)` - Case Insensitive.
-- `.where('address','regex',/[a-j/)` - Support Regex.
+- `.where('address','regex',/[a-j]/)` - Support Regex.
 
 |Name				  |Details|
 |---				  |---|

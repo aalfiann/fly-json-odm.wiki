@@ -100,5 +100,5 @@ console.log(data);
 
 **Note**  
 - `insert()`, `update()`, `modify()` and `delete()` operations above is for single row data.
-- `update()` and `modify()` will act like `append` so the order will be changed.
+- `update()` and `modify()` will act like `append` so the order will be changed and make sure the id must be unique or your data table will be broken.
 - `updateMany()` and `modifyMany()` the order will not changed.

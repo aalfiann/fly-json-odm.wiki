@@ -101,3 +101,4 @@ console.log(data);
 **Note**  
 - `insert()`, `update()`, `modify()` and `delete()` operations above is for single row data.
 - `update()` and `modify()` will act like `append` so the order will be changed.
+- `updateMany()` and `modifyMany()` the order will not changed.

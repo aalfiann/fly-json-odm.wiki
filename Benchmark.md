@@ -4,6 +4,8 @@ Tested in:
 - Core i7
 - Ram 8Gb
 - SSD
+- Node v10.16.3
+- NPM v6.12.0
 
 Note:
 - Result will be different depend on your machine.

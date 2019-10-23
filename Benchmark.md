@@ -11,7 +11,7 @@ Note:
 - Result will be different depend on your machine.
 ---
 
-**1. benchmark-sync**
+**1. benchmark-sync.js**
 ```javascript
 const FlyJson = require('fly-json-odm');
 const nosql = new FlyJson();
@@ -74,7 +74,7 @@ Total: 141ms
 
 ---
 
-**2. benchmark-async**
+**2. benchmark-async.js**
 ```javascript
 const FlyJson = require('fly-json-odm');
 const nosql = new FlyJson();

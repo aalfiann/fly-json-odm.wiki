@@ -1,4 +1,4 @@
-## Here is the Benchmark test for WHERE with 1 Million object.
+## Benchmark test for WHERE with 1 Million object.
 Tested in:
 - Ubuntu 18.04
 - Core i7

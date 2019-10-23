@@ -4,7 +4,7 @@ Welcome to the fly-json-odm wiki!
 - [Getting Started](#getting-started)
 - [CRUD](https://github.com/aalfiann/fly-json-odm/wiki/CRUD)
 - [Query](https://github.com/aalfiann/fly-json-odm/wiki/Query)
-- [Transform](https://github.com/aalfiann/fly-json-odm/wiki/jsonTransform)
+- [Transform](https://github.com/aalfiann/fly-json-odm/wiki/Transform)
 - [Comparison Operators](#comparison-operators)
 - [Limitation](#limitation)
 - [Benchmark](https://github.com/aalfiann/fly-json-odm/wiki/Benchmark)

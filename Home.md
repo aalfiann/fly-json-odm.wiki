@@ -7,6 +7,7 @@ Welcome to the fly-json-odm wiki!
 - [Transform](https://github.com/aalfiann/fly-json-odm/wiki/jsonTransform)
 - [Comparison Operators](#comparison-operators)
 - [Limitation](#limitation)
+- [Benchmark](https://github.com/aalfiann/fly-json-odm/wiki/Benchmark)
 
 ---
 

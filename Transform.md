@@ -69,7 +69,6 @@ var map = {
 		item.iterated = true;
 		return item;
 	}
-}
 };
 ```
 You can read this as follows:

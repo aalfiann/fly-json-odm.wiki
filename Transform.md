@@ -8,7 +8,7 @@ This feature is inspired from the original project by [node-json-transform](http
 ### Basic Example
 
 ```javascript
-var FlyJson = require("fly-json-odm");
+var FlyJson = require("fly-json-odm"); // in browser doesn't need this line
 var nosql = new FlyJson();
 ```
 

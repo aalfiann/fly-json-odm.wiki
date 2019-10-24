@@ -1,6 +1,7 @@
 Welcome to the fly-json-odm wiki!
 
 ## Table of Content
+- [Solutions](#solutions)
 - [Getting Started](#getting-started)
 - [CRUD](https://github.com/aalfiann/fly-json-odm/wiki/CRUD)
 - [Query](https://github.com/aalfiann/fly-json-odm/wiki/Query)
@@ -10,6 +11,15 @@ Welcome to the fly-json-odm wiki!
 - [Benchmark](https://github.com/aalfiann/fly-json-odm/wiki/Benchmark)
 
 ---
+
+### Solutions
+`fly-json-odm` was created to be solutions for : 
+- Simply handle json data table.
+- Query json object with SQL Query logic.
+- Restructuring or make operations in json.
+- Memory storage cache.
+- Manipulation dom table.
+- API Gateway for microservices.
 
 ### Getting Started
 #### Install using NPM

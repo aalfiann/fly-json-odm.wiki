@@ -16,10 +16,15 @@ Welcome to the fly-json-odm wiki!
 ```bash
 $ npm install fly-json-odm
 ```
+**Or simply use in Browser with CDN**
+```html
+<script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1.6.0/src/flyjson.min.js"></script>
+```
+
 
 #### Usage
 ```javascript
-const FlyJson = require('fly-json-odm');
+const FlyJson = require('fly-json-odm'); // in browser doesn't need this line
 
 var nosql = new FlyJson();
 

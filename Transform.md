@@ -258,7 +258,7 @@ var nestedMap = {
 	}
 };
 
-var result = nosql.jsonTransform(data, map).make();
+var result = nosql.jsonTransform(data, baseMap).make();
 ```
 
 The expected output.

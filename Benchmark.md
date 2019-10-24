@@ -9,6 +9,7 @@ Tested in:
 
 Note:
 - Result will be different depend on your machine.
+- Benchmark in browser is available at [here](https://www.measurethat.net/Benchmarks/Show/6204/0/fly-json-odm).
 ---
 
 **1. benchmark-sync.js**

@@ -86,8 +86,8 @@ nosql.promisify((builder) => {return builder}).then((table) => {
 - `.merge(a,b)` - Merge two data table.
 - `.on(a,b)` - Set indentifier to joining two data table.
 - `.orderBy(name,desc=false,primer)` - Sort data ascending or descending by key name (support primer function).
-- `.groupBy(name,sumField=[])` - Grouping data or with sum field (sumfield is column name).
-- `.groupDetail(name,groupName='')` - Grouping data with detail nested.
+- `.groupBy(name,sumField=[])` - Grouping data or with sum field (sumfield is column name). [+ **v1.1.0**]
+- `.groupDetail(name,groupName='')` - Grouping data with detail nested. [+ **v1.1.0**]
 - `.skip(size)` - Skip data by size.
 - `.take(size)` - Take data by size.
 - `.paginate(page,page_size)` - Paginate data by page and page_size.
@@ -104,6 +104,7 @@ nosql.promisify((builder) => {return builder}).then((table) => {
 - `.isEmptyArray(value)` - Determine value is empty and array.
 - `.isEmptyObject(value)` - Determine object value is empty.
 - `.blockingTest(ms=1000)` - Blocking execution of code for asynchronous test.
+- `.foreach()` - Foreach for an array or object. [+ **v1.3.0**]
 - `.safeStringify(value,[space])` - Safe JSON.stringify to avoid type error converting circular structure to json.
 - `.deepClone(array)` - Very safe deep clone an array.
 - `.jsonTransform(data, map)` - For restructuring and performing operations on JSON. Please see [how to use jsonTransform](https://github.com/aalfiann/fly-json-odm/wiki/jsonTransform). [+ **v1.3.0**]
@@ -118,7 +119,7 @@ Example:
 - `.where('address','regex',/[a-j]/)` - Support Regex.
 
 |Name				  |Details     |Version
-|---				  |---|
+|---				  |---         |---|
 |`=` or `==`  |Equality|
 |`===`        |Strict Equality|
 |`!=`         |Not Equals|

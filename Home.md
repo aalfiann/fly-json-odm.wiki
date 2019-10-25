@@ -69,13 +69,13 @@ nosql.promisify((builder) => {return builder}).then((table) => {
 - `-setMode(name)` - Set mode `shallow` or `deep`. Default is `deep`. [+ **v1.7.0**]
 - `.set(data)` - Set data table.
 - `.insert(obj)` - Insert new single object into data table.
-- `.insertMany(obj)` - Insert new multiple object into data table.
+- `.insertMany(obj)` - Insert new multiple object into data table. [+ **v1.5.0**]
 - `.update(id,value,obj)` - Update single data object in data table.
-- `.updateMany(id,value,obj)` - Update multiple data object in data table.
+- `.updateMany(id,value,obj)` - Update multiple data object in data table. [+ **v1.5.0**]
 - `.modify(id,value,obj)` - Modify or Add new key for single data object in data table.
-- `.modifyMany(id,value,obj)` - Modify or Add new key for multiple data object in data table.
+- `.modifyMany(id,value,obj)` - Modify or Add new key for multiple data object in data table. [+ **v1.5.0**]
 - `.delete(id,value)` - Delete single data object in data table.
-- `.deleteMany(id,value)` - Delete multiple data object in data table.
+- `.deleteMany(id,value)` - Delete multiple data object in data table. [+ **v1.5.0**]
 - `.select(key)` - Filter data by select name key.
 - `.where(...args)` - Filter data by where. Please see [comparison-operators](#comparison-operators).
 - `.begin()` - Beginning to build query with condition OR.
@@ -117,7 +117,7 @@ Example:
 - `.where('address','like','Jakarta',false)` - Case Insensitive.
 - `.where('address','regex',/[a-j]/)` - Support Regex.
 
-|Name				  |Details|
+|Name				  |Details     |Version
 |---				  |---|
 |`=` or `==`  |Equality|
 |`===`        |Strict Equality|
@@ -127,11 +127,11 @@ Example:
 |`>=`         |Greater than or equal|
 |`<`          |Less than|
 |`<=`         |Less than or equal|
-|`IN`         |Checks if the value is within an array or object|
+|`IN`         |Checks if the value is within an array or object| [+ **v1.4.0**]
 |`NOT`        |Not Equals (same as `!=`)|
 |`LIKE`       |Search the value|
 |`NOT LIKE`   |Search the value (opposite)|
-|`REGEX`      |Regex search|
+|`REGEX`      |Regex search| [+ **v1.2.0**]
 
 ### Limitation
 This library was created to handle JSON for `modification`/`manipulation` only and any data will be processed and saved in memory for temporary (`On-The-Fly`). Not support for to use with any database server also we don't provide feature how to read JSON from `file`, `stream` or something like that.

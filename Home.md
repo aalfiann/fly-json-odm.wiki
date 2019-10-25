@@ -1,6 +1,6 @@
 Welcome to the fly-json-odm wiki!
 
-## Table of Content
+## Table of Contents
 - [Solutions](#solutions)
 - [Getting Started](#getting-started)
 - [CRUD](https://github.com/aalfiann/fly-json-odm/wiki/CRUD)

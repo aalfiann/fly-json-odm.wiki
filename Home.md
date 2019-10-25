@@ -66,7 +66,7 @@ nosql.promisify((builder) => {return builder}).then((table) => {
 
 ---
 ### Main Method
-- `-setMode(name)` - Set mode `shallow` or `deep`. Default is `deep`.
+- `-setMode(name)` - Set mode `shallow` or `deep`. Default is `deep`. [+ **v1.7.0**]
 - `.set(data)` - Set data table.
 - `.insert(obj)` - Insert new single object into data table.
 - `.insertMany(obj)` - Insert new multiple object into data table.

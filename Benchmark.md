@@ -10,6 +10,7 @@ Tested in:
 Note:
 - Result will be different depend on your machine.
 - This benchmark is only to look how fast query **WHERE** to find one data with `fly-json-odm`.
+- Shallow mode is very fast and good for handle big data but not safe.
 - Benchmark in **browser** is available at [here](https://www.measurethat.net/Benchmarks/Show/6204/0/fly-json-odm).
 ---
 
@@ -141,4 +142,134 @@ Start where at: 2019-10-23 18:14:33
 Found at: 2019-10-23 18:14:33
 Result: [{"id":1000000,"name":"user_1000000"}]
 Total: 142ms
+```
+
+**3. benchmark-sync.js [Shallow Mode]**
+```javascript
+const FlyJson = require('fly-json-odm');
+const nosql = new FlyJson();
+
+var data = [];
+
+var start = 1;
+var end = 1000000;
+
+console.log(new Date().toISOString().replace('T',' ').replace('Z','').substr(0,19));
+console.log('Build '+end+' object datatable');
+
+function buildObject() {
+    return new Promise((resolve,reject) => {
+        for(var i =start;i<=end;i++) {
+            data.push({ id:i, name:'user_'+i });
+        }
+        resolve();
+    });
+}
+
+buildObject().then(resolve => {
+    console.log(new Date().toISOString().replace('T',' ').replace('Z','').substr(0,19));
+    console.log(data.length+' object has been build');
+    console.log('======');
+    return resolve;
+}).then(resolve => {
+    console.log('Set '+data.length+' object into nosql table: '+new Date().toISOString().replace('T',' ').replace('Z','').substr(0,19));
+    var time_start = Date.now();
+    // SHALLOW MODE
+    nosql.setMode('shallow').set(data);
+    var time_end = Date.now();
+    console.log('Total: '+ (time_end-time_start)+'ms');
+    console.log('======');
+    return resolve;
+}).then(resolve => {
+    console.log('Start where at: '+new Date().toISOString().replace('T',' ').replace('Z','').substr(0,19))
+    var time_start = Date.now();
+    // WHERE IS BEGIN FROM HERE
+    var result = nosql.where('id',1000000).exec();
+    var time_end = Date.now();
+    console.log('Found at: '+new Date().toISOString().replace('T',' ').replace('Z','').substr(0,19));
+    console.log('Result: '+JSON.stringify(result));
+    console.log('Total: '+ (time_end-time_start)+'ms');
+});
+```
+Result:
+```bash
+2019-10-25 08:00:33
+Build 1000000 object datatable
+2019-10-25 08:00:33
+1000000 object has been build
+======
+Set 1000000 object into nosql table: 2019-10-25 08:00:33
+Total: 123ms
+======
+Start where at: 2019-10-25 08:00:33
+Found at: 2019-10-25 08:00:33
+Result: [{"id":1000000,"name":"user_1000000"}]
+Total: 84ms
+```
+
+---
+
+**4. benchmark-async.js [Shallow Mode]**
+```javascript
+const FlyJson = require('fly-json-odm');
+const nosql = new FlyJson();
+
+var data = [];
+
+var start = 1;
+var end = 1000000;
+
+console.log(new Date().toISOString().replace('T',' ').replace('Z','').substr(0,19));
+console.log('Build '+end+' object datatable');
+
+function buildObject() {
+    return new Promise((resolve,reject) => {
+        for(var i =start;i<=end;i++) {
+            data.push({ id:i, name:'user_'+i });
+        }
+        resolve();
+    });
+}
+
+buildObject().then(resolve => {
+    console.log(new Date().toISOString().replace('T',' ').replace('Z','').substr(0,19));
+    console.log(data.length+' object has been build');
+    console.log('======');
+    return resolve;
+}).then(resolve => {
+    nosql.promisify(builder => { return builder}).then(table => {
+        console.log('Set '+data.length+' object into nosql table: '+new Date().toISOString().replace('T',' ').replace('Z','').substr(0,19));
+        var time_start = Date.now();
+        // SHALLOW MODE
+        var result = table.setMode('shallow').set(data);
+        var time_end = Date.now();
+        console.log('Total: '+ (time_end-time_start)+'ms');
+        console.log('======');
+        return result;
+    }).then(result => {
+        console.log('Start where at: '+new Date().toISOString().replace('T',' ').replace('Z','').substr(0,19))
+        var time_start = Date.now();
+        // WHERE IS BEGIN FROM HERE
+        var found = result.where('id',1000000).exec();
+        var time_end = Date.now();
+        console.log('Found at: '+new Date().toISOString().replace('T',' ').replace('Z','').substr(0,19));
+        console.log('Result: '+JSON.stringify(found));
+        console.log('Total: '+ (time_end-time_start)+'ms');
+    });
+});
+```
+Result
+```bash
+2019-10-25 08:01:57
+Build 1000000 object datatable
+2019-10-25 08:01:58
+1000000 object has been build
+======
+Set 1000000 object into nosql table: 2019-10-25 08:01:58
+Total: 137ms
+======
+Start where at: 2019-10-25 08:01:58
+Found at: 2019-10-25 08:01:58
+Result: [{"id":1000000,"name":"user_1000000"}]
+Total: 84ms
 ```

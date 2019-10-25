@@ -9,6 +9,7 @@ Tested in:
 
 Note:
 - Result will be different depend on your machine.
+- This benchmark is only to look how fast query **WHERE** to find one data with `fly-json-odm`.
 - Benchmark in **browser** is available at [here](https://www.measurethat.net/Benchmarks/Show/6204/0/fly-json-odm).
 ---
 
@@ -42,6 +43,7 @@ buildObject().then(resolve => {
 }).then(resolve => {
     console.log('Set '+data.length+' object into nosql table: '+new Date().toISOString().replace('T',' ').replace('Z','').substr(0,19));
     var time_start = Date.now();
+    // We separated the SET(data) because we only want to see how fast the query WHERE to find one data in data table
     nosql.set(data);
     var time_end = Date.now();
     console.log('Total: '+ (time_end-time_start)+'ms');
@@ -50,6 +52,7 @@ buildObject().then(resolve => {
 }).then(resolve => {
     console.log('Start where at: '+new Date().toISOString().replace('T',' ').replace('Z','').substr(0,19))
     var time_start = Date.now();
+    // WHERE IS BEGIN FROM HERE
     var result = nosql.where('id',1000000).exec();
     var time_end = Date.now();
     console.log('Found at: '+new Date().toISOString().replace('T',' ').replace('Z','').substr(0,19));
@@ -106,6 +109,7 @@ buildObject().then(resolve => {
     nosql.promisify(builder => { return builder}).then(table => {
         console.log('Set '+data.length+' object into nosql table: '+new Date().toISOString().replace('T',' ').replace('Z','').substr(0,19));
         var time_start = Date.now();
+        // We separated the SET(data) because we only want to see how fast the query WHERE to find one data in data table
         var result = table.set(data);
         var time_end = Date.now();
         console.log('Total: '+ (time_end-time_start)+'ms');
@@ -114,6 +118,7 @@ buildObject().then(resolve => {
     }).then(result => {
         console.log('Start where at: '+new Date().toISOString().replace('T',' ').replace('Z','').substr(0,19))
         var time_start = Date.now();
+        // WHERE IS BEGIN FROM HERE
         var found = result.where('id',1000000).exec();
         var time_end = Date.now();
         console.log('Found at: '+new Date().toISOString().replace('T',' ').replace('Z','').substr(0,19));

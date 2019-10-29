@@ -26,6 +26,8 @@ Here is the reason why you should use `fly-json-odm` :
 - Lightweight to use in browser (minified and gzipped size only **4Kb**).
 - Browser version use ES5 Standard ([support for old browser](https://caniuse.com/#search=es5)).
 
+>> [Back to top](#table-of-contents)
+
 ### Getting Started
 #### Install using NPM
 ```bash
@@ -81,6 +83,8 @@ nosql.promisify((builder) => {return builder}).then((table) => {
 - Structure Data Table JSON must be an `Array` which is contains `Object` like example above.
 - `fly-json-odm` is synchronous as default.
 
+>> [Back to top](#table-of-contents)
+
 ---
 ### Main Method
 - `-setMode(name)` - Set mode `shallow` or `deep`. Default is `deep`. [+ **v1.7.0**]
@@ -126,6 +130,8 @@ nosql.promisify((builder) => {return builder}).then((table) => {
 - `.deepClone(array)` - Very safe deep clone an array.
 - `.jsonTransform(data, map)` - For restructuring and performing operations on JSON. Please see [how to use jsonTransform](https://github.com/aalfiann/fly-json-odm/wiki/jsonTransform). [+ **v1.3.0**]
 
+>> [Back to top](#table-of-contents)
+
 ---
 ### Comparison Operators
 Here is the comparison operator to use with `.where(...args)`.  
@@ -151,9 +157,13 @@ Example:
 |`NOT LIKE`   |Search the value (opposite)|
 |`REGEX`      |Regex search| [+ **v1.2.0**]
 
+>> [Back to top](#table-of-contents)
+
 ### Limitation
 This library was created to handle JSON for `modification`/`manipulation` only and any data will be processed and saved in memory for temporary (`On-The-Fly`). Not support for to use with any database server also we don't provide feature how to read JSON from `file`, `stream` or something like that.
 
 ### Minimum Requirement
 - NodeJS v6
 - [Browser as they support ES5](https://caniuse.com/#search=es5)
+
+>> [Back to top](#table-of-contents)

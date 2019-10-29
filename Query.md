@@ -15,6 +15,7 @@ Below here is the example how you can use your logic as similar when you created
 - |-- [Group By or with SUM](#group-by-or-with-sum)
 - |-- [Select + Group By + SUM(stock) + Order By](#select--group-by--sumstock--order-by)
 - |-- [Group Detail Nested](#group-detail-nested)
+- [Join Query](#join-query)
 
 ### Example Data
 All example at here will use this example data json array.
@@ -278,8 +279,8 @@ console.log(data);
 
 ---
 
-###### - Join Merge
-- Merge two data table
+### Join Query
+#### Join Merge Two Data Table
 ```javascript
 var data = nosql.set(data1).join('profile',data2)
   .merge('user_id','id')
@@ -287,28 +288,36 @@ var data = nosql.set(data1).join('profile',data2)
 console.log(data);
 ```
 
-- Merge multiple data table
+> [Back to top](#table-of-contents)
+
+#### Join Merge Multiple Data Table
 ```javascript
 var table = nosql.set(data1).join('profile',data2).merge('user_id','id').exec();
 var data = nosql.set(table).join('bio',data3).merge('user_id','id').exec();
 console.log(data);
 ```
+
+> [Back to top](#table-of-contents)
+
 ---
-###### - Join On
-- Join on two data table
+###### - Join On Two Data Table
 ```javascript
 var data = nosql.set(data1).join('profile',data2).on('user_id','id').exec();
 console.log(data);
 ```
 
-- Join on multiple data table
+> [Back to top](#table-of-contents)
+
+#### Join On Multiple Data Table
 ```javascript
 var profile = nosql.set(data1).join('profile',data2).on('user_id','id').exec();
 var data = nosql.set(profile).join('bio',data3).on('user_id','id').exec();
 console.log(data);
 ```
 
-- Join on multiple nested data table
+> [Back to top](#table-of-contents)
+
+#### Join On Multiple Nested Data Table
 ```javascript
 var bio = nosql.set(data2).join('bio',data3).on('id','id').exec();
 var data = nosql.set(data1).join('data',bio).on('user_id','id').exec();
@@ -316,3 +325,5 @@ console.log(data);
 ```
 **Note:**
 - JOIN in `fly-json-odm` will act like `LEFT JOIN` in SQL Query
+
+> [Back to top](#table-of-contents)

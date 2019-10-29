@@ -20,7 +20,7 @@ Here is the reason why you should use `fly-json-odm` :
 - Query json array with SQL Query logic.
 - Restructuring or make operations in json.
 - Manage memory storage cache.
-- Manipulation dom table.
+- Manipulation json array to dom table.
 - API Gateway for microservices.
 - Very fast to handle big data, see [benchmark](https://github.com/aalfiann/fly-json-odm/wiki/Benchmark).
 - Lightweight to use in browser (minified and gzipped size only **4Kb**).

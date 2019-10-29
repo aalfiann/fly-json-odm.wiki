@@ -11,7 +11,7 @@ Note:
 - Result will be different depend on your machine.
 - This benchmark is only to look how fast query **WHERE** to find one data with `fly-json-odm`.
 - Shallow mode is **10x faster** and good for handle big data.
-- Benchmark in **browser** is available at [here](https://www.measurethat.net/Benchmarks/Show/6210/1/fly-json-odm---180).
+
 ---
 
 ### Table of Contents
@@ -19,6 +19,7 @@ Note:
 - [2. benchmark-async.js](#2-benchmark-asyncjs)
 - [3. benchmark-sync.js [Shallow Mode]](#3-benchmark-syncjs-shallow-mode)
 - [4. benchmark-async.js [Shallow Mode]](#4-benchmark-asyncjs-shallow-mode)
+- [5. Benchmark in Browser](https://www.measurethat.net/Benchmarks/Show/6210/1/fly-json-odm---180)
 
 #### 1. benchmark-sync.js
 ```javascript

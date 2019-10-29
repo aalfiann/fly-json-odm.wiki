@@ -14,7 +14,13 @@ Note:
 - Benchmark in **browser** is available at [here](https://www.measurethat.net/Benchmarks/Show/6210/1/fly-json-odm---180).
 ---
 
-**1. benchmark-sync.js**
+### Table of Contents
+- [1. benchmark-sync.js](#1-benchmark-syncjs)
+- [2. benchmark-async.js](#2-benchmark-asyncjs)
+- [3. benchmark-sync.js [Shallow Mode]](#3-benchmark-syncjs-shallow-mode)
+- [4. benchmark-async.js [Shallow Mode]](#4-benchmark-asyncjs-shallow-mode)
+
+#### 1. benchmark-sync.js
 ```javascript
 const FlyJson = require('fly-json-odm');
 const nosql = new FlyJson();
@@ -77,9 +83,11 @@ Result: [{"id":1000000,"name":"user_1000000"}]
 Total: 141ms
 ```
 
+> [Back to top](#table-of-contents)
+
 ---
 
-**2. benchmark-async.js**
+#### 2. benchmark-async.js
 ```javascript
 const FlyJson = require('fly-json-odm');
 const nosql = new FlyJson();
@@ -144,7 +152,11 @@ Result: [{"id":1000000,"name":"user_1000000"}]
 Total: 142ms
 ```
 
-**3. benchmark-sync.js [Shallow Mode]**
+> [Back to top](#table-of-contents)
+
+---
+
+#### 3. benchmark-sync.js [Shallow Mode]
 ```javascript
 const FlyJson = require('fly-json-odm');
 const nosql = new FlyJson();
@@ -207,9 +219,11 @@ Result: [{"id":1000000,"name":"user_1000000"}]
 Total: 84ms
 ```
 
+> [Back to top](#table-of-contents)
+
 ---
 
-**4. benchmark-async.js [Shallow Mode]**
+#### 4. benchmark-async.js [Shallow Mode]
 ```javascript
 const FlyJson = require('fly-json-odm');
 const nosql = new FlyJson();

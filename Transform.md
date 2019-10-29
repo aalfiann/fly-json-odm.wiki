@@ -115,7 +115,7 @@ The expected output.
 
 ### Advanced Example
 
-```
+```javascript
 var map = {
 	list: 'items',
 	item: {
@@ -178,7 +178,7 @@ var result = nosql.jsonTransform(data, map).make();
 ```
 
 The expected output.
-```
+```javascript
 [
 	{
 	    "id": "books",
@@ -219,7 +219,7 @@ The expected output.
 
 ### Multi-template Example
 
-```
+```javascript
 var data = {
     products: [{
         id: 'books0',
@@ -270,7 +270,7 @@ var result = nosql.jsonTransform(data, baseMap).make();
 
 The expected output.
 
-```
+```javascript
 [
 	{
 	    "myid": "books0",

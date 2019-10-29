@@ -162,6 +162,8 @@ Example:
 ### Limitation
 This library was created to handle JSON for `modification`/`manipulation` only and any data will be processed and saved in memory for temporary (`On-The-Fly`). Not support for to use with any database server also we don't provide feature how to read JSON from `file`, `stream` or something like that.
 
+> [Back to top](#table-of-contents)
+
 ### Minimum Requirement
 - NodeJS v6
 - [Browser as they support ES5](https://caniuse.com/#search=es5)

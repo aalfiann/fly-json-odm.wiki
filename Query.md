@@ -1,7 +1,13 @@
 Below here is the example how you can use your logic as similar when you created `SQL Query` with `fly-json-odm`.
 
-###### Example Data
-All example at here will use this example data json.
+### Table of Contents
+- [Example Data](#example-data)
+- [Basic Query](#basic-query)
+- > [Select + Where](#select--where)
+- > [Select + Where Between](#select--where-between)
+
+### Example Data
+All example at here will use this example data json array.
 ```javascript
 var data1 = [
     {user_id:1,name:'budi',age:10},
@@ -34,9 +40,11 @@ var data4 = [
 ];
 ```
 
-###### - Basic
+> [Back to top](#table-of-contents)
 
-- **Select + Where**
+### Basic Query
+
+#### Select + Where
 ```javascript
 var data = nosql.set(data2)
   .select(['id','address'])
@@ -51,7 +59,9 @@ FROM data2
 WHERE address = 'jakarta';
 ```
 
-- **Select + Where Between**
+> [Back to top](#table-of-contents)
+
+#### Select + Where Between
 ```javascript
 var data = nosql.set(data1)
   .select(['user_id','name','age'])
@@ -66,6 +76,8 @@ SELECT user_id, name, age
 FROM data1 
 WHERE age BETWEEN '10' AND '30';
 ```
+
+> [Back to top](#table-of-contents)
 
 - **Select + Where + And**
 ```javascript

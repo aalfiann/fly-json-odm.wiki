@@ -11,6 +11,10 @@ Below here is the example how you can use your logic as similar when you created
 - |-- [Select + Where + Or + Order By + Limit](#select--where--or--order-by--limit)
 - |-- [Select + Where + Or + Order By + Limit + Offset](#select--where--or--order-by--limit--offset)
 - |-- [Select + Where + Or + Order By + Pagination](#select--where--or--order-by--pagination)
+- [Group Query](#group-query)
+- |-- [Group By or with SUM](#group-by-or-with-sum)
+- |-- [Select + Group By + SUM(stock) + Order By](#select--group-by--sumstock--order-by)
+- |-- [Group Detail Nested](#group-detail-nested)
 
 ### Example Data
 All example at here will use this example data json array.
@@ -222,7 +226,8 @@ console.log(data);
 > [Back to top](#table-of-contents)
 
 ---
-### Group By or with SUM
+### Group Query
+#### Group By or with SUM
 At example above we are always use `select()`, but you are able to query without `select()` like this
 ```javascript
 var data = nosql.set(data4)
@@ -240,7 +245,7 @@ ORDER BY brand ASC;
 
 > [Back to top](#table-of-contents)
 
-- **Select + Group By + Sum(stock) + Order By**
+#### Select + Group By + Sum(stock) + Order By
 ```javascript
 var data = nosql.set(data4)
   .groupBy('brand',['stock'])
@@ -259,13 +264,18 @@ ORDER BY brand ASC;
 **Note:** 
 - `select()` method is optional, so you are able to put `select()` on **first** or **tail** before `exec()`.
 - `item_count` and `average_stock` is added automatically when you are using `groupBy` with `sumField`.
----
-###### - GroupDetail
+
+> [Back to top](#table-of-contents)
+
+#### Group Detail Nested
 This is for grouping data but the data detail will show as nested. This feature is not exists at mostly relation database engine, so I can not show you how the query is.
 ```javascript
 var data = nosql.set(data4).groupDetail('brand').exec();
 console.log(data);
 ```
+
+> [Back to top](#table-of-contents)
+
 ---
 
 ###### - Join Merge

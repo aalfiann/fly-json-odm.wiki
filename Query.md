@@ -3,8 +3,10 @@ Below here is the example how you can use your logic as similar when you created
 ### Table of Contents
 - [Example Data](#example-data)
 - [Basic Query](#basic-query)
-- > [Select + Where](#select--where)
-- > [Select + Where Between](#select--where-between)
+- |-- [Select + Where](#select--where)
+- |-- [Select + Where Between](#select--where-between)
+- |-- [Select + Where + And](#select--where--and)
+- |-- [Select + Where + Or](#select--where--or)
 
 ### Example Data
 All example at here will use this example data json array.
@@ -79,7 +81,7 @@ WHERE age BETWEEN '10' AND '30';
 
 > [Back to top](#table-of-contents)
 
-- **Select + Where + And**
+#### Select + Where + And
 ```javascript
 var data = nosql.set(data2)
   .select(['id','address'])
@@ -96,7 +98,9 @@ WHERE address LIKE '%a%'
 AND address LIKE '%ba%';
 ```
 
-- **Select + Where + Or**
+> [Back to top](#table-of-contents)
+
+#### Select + Where + Or
 ```javascript
 var data = nosql.set(data2)
   .select(['id','address'])
@@ -115,6 +119,8 @@ FROM data2
 WHERE address LIKE '%u%' 
 OR address = 'solo';
 ```
+
+> [Back to top](#table-of-contents)
 
 - **Select + Where + Or + Order By**
 ```javascript

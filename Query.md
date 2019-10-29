@@ -7,6 +7,10 @@ Below here is the example how you can use your logic as similar when you created
 - |-- [Select + Where Between](#select--where-between)
 - |-- [Select + Where + And](#select--where--and)
 - |-- [Select + Where + Or](#select--where--or)
+- |-- [Select + Where + Or + Order By](#select--where--or--order-by)
+- |-- [Select + Where + Or + Order By + Limit](#select--where--or--order-by--limit)
+- |-- [Select + Where + Or + Order By + Limit + Offset](#select--where--or--order-by--limit--offset)
+- |-- [Select + Where + Or + Order By + Pagination](#select--where--or--order-by--pagination)
 
 ### Example Data
 All example at here will use this example data json array.
@@ -122,7 +126,7 @@ OR address = 'solo';
 
 > [Back to top](#table-of-contents)
 
-- **Select + Where + Or + Order By**
+#### Select + Where + Or + Order By
 ```javascript
 var data = nosql.set(data2)
   .select(['id','address'])
@@ -144,7 +148,9 @@ OR address = 'solo'
 ORDER BY 'id' ASC;
 ```
 
-- **Select + Where + Or + Order By + Limit**
+> [Back to top](#table-of-contents)
+
+#### Select + Where + Or + Order By + Limit
 ```javascript
 var data = nosql.set(data2)
   .select(['id','address'])
@@ -168,7 +174,9 @@ ORDER BY 'id' ASC
 LIMIT 2;
 ```
 
-- **Select + Where + Or + Order By + Limit + Offset**
+> [Back to top](#table-of-contents)
+
+#### Select + Where + Or + Order By + Limit + Offset
 ```javascript
 var data = nosql.set(data2)
   .select(['id','address'])
@@ -192,6 +200,10 @@ OR address = 'solo'
 ORDER BY 'id' ASC 
 LIMIT 1,2;
 ```
+
+> [Back to top](#table-of-contents)
+
+#### Select + Where + Or + Order By + Pagination
 Limit and Offset mostly use for pagination, but we have more simpler way to make a pagination
 ```javascript
 var data = nosql.set(data2)
@@ -206,8 +218,11 @@ var data = nosql.set(data2)
   .exec();
 console.log(data);
 ```
+
+> [Back to top](#table-of-contents)
+
 ---
-###### - Group By or with SUM
+### Group By or with SUM
 At example above we are always use `select()`, but you are able to query without `select()` like this
 ```javascript
 var data = nosql.set(data4)
@@ -222,6 +237,8 @@ SELECT * FROM data4
 GROUP BY brand 
 ORDER BY brand ASC;
 ```
+
+> [Back to top](#table-of-contents)
 
 - **Select + Group By + Sum(stock) + Order By**
 ```javascript

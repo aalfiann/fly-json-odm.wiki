@@ -4,6 +4,10 @@ Sometimes instead of updating or modifying whole data json, it's better to restr
 This feature is inspired from the original project by [node-json-transform](https://github.com/bozzltron/node-json-transform). 
 
 ## Usage
+- [Basic Example](#basic-example)
+- [Advanced Example](#advanced-example)
+- [Multi Template Example](#multi-template-example)
+- [Context Example](#context-example)
 
 ### Basic Example
 
@@ -107,6 +111,7 @@ The expected output.
 ]
 ```
 
+> [Back to top](#usage)
 
 ### Advanced Example
 
@@ -210,6 +215,8 @@ The expected output.
 ]
 ```
 
+> [Back to top](#usage)
+
 ### Multi-template Example
 
 ```
@@ -284,6 +291,8 @@ The expected output.
 ]
 ```
 
+> [Back to top](#usage)
+
 ### Context Example
 
 First we need some data.
@@ -340,5 +349,4 @@ The expected output.
     ]
 ```
 
-
-Enjoy!
+> [Back to top](#usage)

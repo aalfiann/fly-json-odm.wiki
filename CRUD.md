@@ -1,4 +1,14 @@
+CRUD in json array with `fly-json-odm`.  
+
+### Table of Contents
+- [Example Data](#example-data)
+- [Insert](#insert)
+- [Update](#update)
+- [Modify](#modify)
+- [Delete](#delete)
+
 ### Example Data
+Any CRUD below will use this example data json array.
 ```javascript
 var data2 = [
     {id:1,address:'bandung',email:'a@b.com'},
@@ -24,6 +34,8 @@ var data2modify = [
 ];
 ```
 
+> [Back to top](#table-of-contents)
+
 ### Insert
 ```javascript
 var data = nosql.set(data2)
@@ -44,6 +56,8 @@ var data = nosql.set(data2)
 console.log(data);
 ```
 
+> [Back to top](#table-of-contents)
+
 ### Update
 ```javascript
 var data = nosql.set(data2)
@@ -62,6 +76,8 @@ var data = nosql.set(data2)
   .exec();
 console.log(data);
 ```
+
+> [Back to top](#table-of-contents)
 
 ### Modify
 ```javascript
@@ -83,6 +99,8 @@ var data = nosql.set(data2)
 console.log(data);
 ```
 
+> [Back to top](#table-of-contents)
+
 ### Delete
 ```javascript
 var data = nosql.set(data2)
@@ -97,6 +115,8 @@ var data = nosql.set(data2)
   .exec();
 console.log(data);
 ```
+
+> [Back to top](#table-of-contents)
 
 **Note**  
 - `insert()`, `update()`, `modify()` and `delete()` operations above is for single row data.

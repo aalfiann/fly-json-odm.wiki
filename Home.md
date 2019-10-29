@@ -1,7 +1,7 @@
 Welcome to the fly-json-odm wiki!
 
 ## Table of Contents
-- [Why shoult I use this](#why-should-i-use-this)
+- [Why should I use this](#why-should-i-use-this)
 - [Getting Started](#getting-started)
 - [CRUD](https://github.com/aalfiann/fly-json-odm/wiki/CRUD)
 - [Query](https://github.com/aalfiann/fly-json-odm/wiki/Query)

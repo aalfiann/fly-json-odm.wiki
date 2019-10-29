@@ -23,7 +23,7 @@ Below here is the example how you can use your logic as similar when you created
 - |-- [Join On Multiple Nested Data Table](#join-on-multiple-nested-data-table)
 
 ### Example Data
-Any queries at here will use this example data json array.
+Any queries below will use this example data json array.
 ```javascript
 var data1 = [
     {user_id:1,name:'budi',age:10},

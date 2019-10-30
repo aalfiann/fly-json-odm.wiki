@@ -13,7 +13,7 @@ Welcome to the `fly-json-odm` wiki!
 ---
 
 ### Why should I use this?
-`fly-json-odm` is the ODM library to handle JSON on the fly like `NOSQL` does. You are able to make manipulation of JSON like ORM. For example is to do `Insert`, `Read`, `Update`, `Modify`, `Delete`, `Join` and `Query`.  
+`fly-json-odm` is the ODM library to handle JSON on the fly like `NOSQL` does. You are able to make manipulation of JSON like ORM. For example is to do `Insert`, `Read`, `Update`, `Modify`, `Delete`, `Join`, `Query` and `Transform`.  
 
 Here is the reason why you should use `fly-json-odm` : 
 - Simply handle data table with json.

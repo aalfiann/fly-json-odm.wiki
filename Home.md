@@ -160,7 +160,7 @@ Example:
 > [Back to top](#table-of-contents)
 
 ### Limitation
-This is not a client database library also we don't provide feature how to read JSON from `file`, `stream` or something like that.
+This is not a client database library, so there is no adapter for connecting to popular database engine like `MySQL`, `MongoDB`, `etc`. Also we don't provide feature how to read JSON from `file`, `stream` or something like that.
 
 > [Back to top](#table-of-contents)
 

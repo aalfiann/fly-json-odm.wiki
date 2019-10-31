@@ -160,7 +160,7 @@ Example:
 > [Back to top](#table-of-contents)
 
 ### Limitation
-This library was created to handle JSON for `modification`/`manipulation` only and any data will be processed and saved in memory for temporary (`On-The-Fly`). Not support for to use with any database server also we don't provide feature how to read JSON from `file`, `stream` or something like that.
+This is not a client database library also we don't provide feature how to read JSON from `file`, `stream` or something like that.
 
 > [Back to top](#table-of-contents)
 

@@ -160,8 +160,6 @@ Example:
 > [Back to top](#table-of-contents)
 
 ### Limitation
-This library was created to handle JSON for modification/manipulation only and any data will be processed and saved in memory for temporary (On-The-Fly).  
-
 This is not like a client database library, so there is no adapter for connecting to popular database engine like `MySQL`, `SQLite`, `MongoDB`, `etc`. Also we don't provide feature how to read JSON from `file`, `stream` or something like that.
 
 > [Back to top](#table-of-contents)

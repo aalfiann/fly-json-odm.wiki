@@ -10,7 +10,7 @@ Tested in:
 Note:
 - Result will be different depend on your machine.
 - This benchmark is only to look how fast query **WHERE** to find one data with `fly-json-odm`.
-- Shallow mode is **10x faster** and good for handle big data.
+- Shallow mode is **5x faster** and good for handle big data.
 
 ---
 
@@ -70,18 +70,18 @@ buildObject().then(resolve => {
 ```
 Result:
 ```bash
-2019-10-23 18:11:57
+2019-11-02 01:17:13
 Build 1000000 object datatable
-2019-10-23 18:11:57
+2019-11-02 01:17:14
 1000000 object has been build
 ======
-Set 1000000 object into nosql table: 2019-10-23 18:11:57
-Total: 1064ms
+Set 1000000 object into nosql table: 2019-11-02 01:17:14
+Total: 312ms
 ======
-Start where at: 2019-10-23 18:11:58
-Found at: 2019-10-23 18:11:58
+Start where at: 2019-11-02 01:17:14
+Found at: 2019-11-02 01:17:14
 Result: [{"id":1000000,"name":"user_1000000"}]
-Total: 141ms
+Total: 68ms
 ```
 
 > [Back to top](#table-of-contents)
@@ -139,18 +139,18 @@ buildObject().then(resolve => {
 ```
 Result
 ```bash
-2019-10-23 18:14:32
+2019-11-02 01:18:13
 Build 1000000 object datatable
-2019-10-23 18:14:32
+2019-11-02 01:18:13
 1000000 object has been build
 ======
-Set 1000000 object into nosql table: 2019-10-23 18:14:32
-Total: 1071ms
+Set 1000000 object into nosql table: 2019-11-02 01:18:13
+Total: 263ms
 ======
-Start where at: 2019-10-23 18:14:33
-Found at: 2019-10-23 18:14:33
+Start where at: 2019-11-02 01:18:14
+Found at: 2019-11-02 01:18:14
 Result: [{"id":1000000,"name":"user_1000000"}]
-Total: 142ms
+Total: 58ms
 ```
 
 > [Back to top](#table-of-contents)
@@ -206,18 +206,18 @@ buildObject().then(resolve => {
 ```
 Result:
 ```bash
-2019-10-25 08:00:33
+2019-11-02 01:19:41
 Build 1000000 object datatable
-2019-10-25 08:00:33
+2019-11-02 01:19:41
 1000000 object has been build
 ======
-Set 1000000 object into nosql table: 2019-10-25 08:00:33
-Total: 123ms
+Set 1000000 object into nosql table: 2019-11-02 01:19:41
+Total: 82ms
 ======
-Start where at: 2019-10-25 08:00:33
-Found at: 2019-10-25 08:00:33
+Start where at: 2019-11-02 01:19:41
+Found at: 2019-11-02 01:19:41
 Result: [{"id":1000000,"name":"user_1000000"}]
-Total: 84ms
+Total: 63ms
 ```
 
 > [Back to top](#table-of-contents)
@@ -275,18 +275,18 @@ buildObject().then(resolve => {
 ```
 Result
 ```bash
-2019-10-25 08:01:57
+2019-11-02 01:20:32
 Build 1000000 object datatable
-2019-10-25 08:01:58
+2019-11-02 01:20:32
 1000000 object has been build
 ======
-Set 1000000 object into nosql table: 2019-10-25 08:01:58
-Total: 137ms
+Set 1000000 object into nosql table: 2019-11-02 01:20:32
+Total: 81ms
 ======
-Start where at: 2019-10-25 08:01:58
-Found at: 2019-10-25 08:01:58
+Start where at: 2019-11-02 01:20:32
+Found at: 2019-11-02 01:20:32
 Result: [{"id":1000000,"name":"user_1000000"}]
-Total: 84ms
+Total: 62ms
 ```
 
 > [Back to top](#table-of-contents)

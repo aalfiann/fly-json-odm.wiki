@@ -10,7 +10,7 @@ Tested in:
 Note:
 - Result will be different depend on your machine.
 - This benchmark is only to look how fast query **WHERE** to find one data with `fly-json-odm`.
-- Shallow mode is **5x faster** and good for handle big data.
+- Shallow mode is **10x faster** and good for handle big data.
 
 ---
 

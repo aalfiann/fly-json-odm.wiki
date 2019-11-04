@@ -160,7 +160,8 @@ Example:
 > [Back to top](#table-of-contents)
 
 ### Limitation
-This is not like a client database library, so there is no adapter for connecting to popular database engine like `MySQL`, `SQLite`, `MongoDB`, `etc`. Also we don't provide feature how to read JSON from `file`, `stream` or something like that.
+- This is not like a client database library, so there is no adapter for connecting to popular database engine like `MySQL`, `SQLite`, `MongoDB`, `etc`.  
+- In this library there is no feature how to read JSON from `file`, `stream` or something like that. If you need this, you can see this project [fly-json-db](https://github.com/aalfiann/fly-json-db).
 
 > [Back to top](#table-of-contents)
 

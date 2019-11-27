@@ -122,4 +122,4 @@ console.log(data);
 - `insert()`, `update()`, `modify()` and `delete()` operations above is for single row data.
 - `update()` and `modify()` will act like `append` so the order will be changed and make sure the id must be unique or your data table will be broken.
 - `updateMany()` and `modifyMany()` the order will not changed.
-- You are not allowed to use `setMode('shallow')` for `modifyMany()` because object reference still keep. 
+- You are not allowed to use `setMode('shallow')` for `modifyMany()` because multiple modify process required the object reference to keep the old data object. If we don't disable it, this will going to break your original data array.

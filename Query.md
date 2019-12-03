@@ -105,6 +105,7 @@ WHERE age BETWEEN '10' AND '30';
 ```
 
 #### Select + Where Date Between
+It's recommended if your date is use number as Unix format. But if your date is string, you can make between with `where + function` like below this.
 ```javascript
 var startDate = new Date("2019-10-01");
 var endDate = new Date("2019-10-04");

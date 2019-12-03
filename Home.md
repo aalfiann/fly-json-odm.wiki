@@ -156,6 +156,7 @@ Example:
 |`LIKE`       |Search the value|
 |`NOT LIKE`   |Search the value (opposite)|
 |`REGEX`      |Regex search| [+ **v1.2.0**]
+|`FUNCTION`   |Use function for advanced search| [+ **v1.9.0**]
 
 > [Back to top](#table-of-contents)
 

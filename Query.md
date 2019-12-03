@@ -5,6 +5,7 @@ Below here is the example how you can use your logic as similar when you created
 - [Basic Query](#basic-query)
 - |-- [Select + Where](#select--where)
 - |-- [Select + Where Between](#select--where-between)
+- |-- [Select + Where Date Between](#select--where-date-between)
 - |-- [Select + Where + And](#select--where--and)
 - |-- [Select + Where + Or](#select--where--or)
 - |-- [Select + Where + Or + Order By](#select--where--or--order-by)
@@ -119,8 +120,8 @@ console.log(data);
 similar in SQL Query
 ```sql
 SELECT user_id, name, age 
-FROM data1 
-WHERE age BETWEEN '10' AND '30';
+FROM rangedata 
+WHERE date(created) BETWEEN '2019-10-01' AND '2019-10-04';
 ```
 
 > [Back to top](#table-of-contents)

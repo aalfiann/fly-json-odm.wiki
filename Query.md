@@ -119,7 +119,7 @@ console.log(data);
 ```
 similar in SQL Query
 ```sql
-SELECT user_id, name, age 
+SELECT id, name, created 
 FROM rangedata 
 WHERE date(created) BETWEEN '2019-10-01' AND '2019-10-04';
 ```

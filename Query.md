@@ -110,7 +110,7 @@ var startDate = new Date("2019-10-01");
 var endDate = new Date("2019-10-04");
 var data = nosql.set(rangedata)
   .select(['id','name','created'])
-  .where('created','function',value => {
+  .where('created','function',function(value) {
     aDate = new Date(value);
     return aDate >= startDate && aDate <= endDate;
   })

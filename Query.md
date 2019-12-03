@@ -54,6 +54,16 @@ var data4 = [
     {brand:'Ford',color:'white',stock:49},
     {brand:'Peugot',color:'white',stock:23}
 ];
+
+var rangedata = [
+    {id:1,name:'AAA',created:'2019-10-01 00:02:33'},
+    {id:2,name:'BBB',created:'2019-10-02 01:52:53'},
+    {id:3,name:'CCC',created:'2019-10-03 02:42:43'},
+    {id:4,name:'DDD',created:'2019-10-04 03:32:13'},
+    {id:5,name:'EEE',created:'2019-10-05 04:22:13'},
+    {id:6,name:'FFF',created:'2019-10-06 05:12:33'},
+    {id:7,name:'GGG',created:'2019-10-07 06:02:03'}
+];
 ```
 
 > [Back to top](#table-of-contents)
@@ -83,6 +93,26 @@ var data = nosql.set(data1)
   .select(['user_id','name','age'])
   .where('age','>=','10')
   .where('age','<=','30')
+  .exec();
+console.log(data);
+```
+similar in SQL Query
+```sql
+SELECT user_id, name, age 
+FROM data1 
+WHERE age BETWEEN '10' AND '30';
+```
+
+#### Select + Where Date Between
+```javascript
+var startDate = new Date("2019-10-01");
+var endDate = new Date("2019-10-04");
+var data = nosql.set(rangedata)
+  .select(['id','name','created'])
+  .where('created','function',value => {
+    aDate = new Date(value);
+    return aDate >= startDate && aDate <= endDate;
+  })
   .exec();
 console.log(data);
 ```

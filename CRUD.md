@@ -45,7 +45,12 @@ var data = nosql.set(data2)
     email:'i@j.com'
   })
   .exec();
+
+// test output
 console.log(data);
+// result
+data2 = nosql.shallowClone(data);
+console.log(data2);
 ```
 
 ### Insert Multiple
@@ -53,7 +58,12 @@ console.log(data);
 var data = nosql.set(data2)
   .insertMany(data2insert)
   .exec();
+
+// test output
 console.log(data);
+// result
+data2 = nosql.shallowClone(data);
+console.log(data2);
 ```
 
 > [Back to top](#table-of-contents)
@@ -66,7 +76,12 @@ var data = nosql.set(data2)
     email:'xxx@gmail.com'
   })
   .exec();
+
+// test output
 console.log(data);
+// result
+data2 = nosql.shallowClone(data);
+console.log(data2);
 ```
 
 ### Update Multiple
@@ -74,7 +89,12 @@ console.log(data);
 var data = nosql.set(data2)
   .updateMany('id',data2update)
   .exec();
+
+// test output
 console.log(data);
+// result
+data2 = nosql.shallowClone(data);
+console.log(data2);
 ```
 
 > [Back to top](#table-of-contents)
@@ -88,7 +108,12 @@ var data = nosql.set(data2)
     about:'Just ordinary programmer'
   })
   .exec();
+
+// test output
 console.log(data);
+// result
+data2 = nosql.shallowClone(data);
+console.log(data2);
 ```
 
 ### Modify Multiple
@@ -96,7 +121,12 @@ console.log(data);
 var data = nosql.set(data2)
   .modifyMany('id',data2modify)
   .exec();
+
+// test output
 console.log(data);
+// result
+data2 = nosql.shallowClone(data);
+console.log(data2);
 ```
 
 > [Back to top](#table-of-contents)
@@ -105,7 +135,12 @@ console.log(data);
 ```javascript
 var data = nosql.set(data2)
   .delete('id',5).exec();
+
+// test output
 console.log(data);
+// result
+data2 = nosql.shallowClone(data);
+console.log(data2);
 ```
 
 ### Delete Multiple
@@ -113,7 +148,12 @@ console.log(data);
 var data = nosql.set(data2)
   .deleteMany('id',[5,2])
   .exec();
+
+// test output
 console.log(data);
+// result
+data2 = nosql.shallowClone(data);
+console.log(data2);
 ```
 
 > [Back to top](#table-of-contents)

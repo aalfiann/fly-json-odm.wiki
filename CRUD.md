@@ -159,6 +159,7 @@ console.log(data2);
 > [Back to top](#table-of-contents)
 
 **Note**  
+- `Update`, `Modify` and `Delete` operations in `fly-json-odm` is rely on `unique key` for performance speed reason.
 - `insert()`, `update()`, `modify()` and `delete()` operations above is for single row data.
 - `update()` and `modify()` will act like `append` so the order will be changed and make sure the id must be unique or your data table will be broken.
 - `updateMany()` and `modifyMany()` for multiple row data (support for single row data) and the order will not changed.

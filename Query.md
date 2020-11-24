@@ -199,7 +199,7 @@ OR email LIKE '%@%';
 
 Note:
 - Multiple OR in many different field could lead you many duplicate data result so you have to use `.distinct()`.
-- Using `.distinct()` is slower because it will check all object values. If you know the unique field (ex. field *id* should be unique) then just use `.distinct('id')`. For more detail please see [Distinct API](#). 
+- Using `.distinct()` is slower because it will check all object values. If you know the unique field (ex. field **id** should be unique) then just use `.distinct('id')`. For more detail please see [Distinct API](#). 
 
 > [Back to top](#table-of-contents)
 

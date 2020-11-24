@@ -3,6 +3,7 @@ Welcome to the `fly-json-odm` wiki!
 ## Table of Contents
 - [Why should I use this](#why-should-i-use-this)
 - [Getting Started](#getting-started)
+- [Main Method](#main-method)
 - [CRUD](https://github.com/aalfiann/fly-json-odm/wiki/CRUD)
 - [Query](https://github.com/aalfiann/fly-json-odm/wiki/Query)
 - [Transform](https://github.com/aalfiann/fly-json-odm/wiki/Transform)

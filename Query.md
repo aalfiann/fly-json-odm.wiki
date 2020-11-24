@@ -1,5 +1,9 @@
 Below here is the example how you can use your logic as similar when you created `SQL Query` with `fly-json-odm`.
 
+Most of query in below example is case sensitive. To make it case insensitive you have to set **false**.  
+Ex: `.where('address', 'like', 'a', false)`.  
+For more detail please see [Comparison Operators](https://github.com/aalfiann/fly-json-odm/wiki#comparison-operators).
+
 ### Table of Contents
 - [Example Data](#example-data)
 - [Basic Query](#basic-query)
@@ -195,7 +199,7 @@ OR email LIKE '%@%';
 
 Note:
 - Multiple OR in many different field could lead you many duplicate data result so you have to use `.distinct()`.
-- In above example is case sensitive, to make case insensitive you have to set false. Ex: `.where('address','like','u', false)` 
+- Using `.distinct()` is slower because it will check all object values. If you know the unique field (ex. field *id* should be unique) then just use `.distinct('id')`. For more detail please see [Distinct API](#). 
 
 > [Back to top](#table-of-contents)
 

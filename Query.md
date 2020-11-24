@@ -8,6 +8,7 @@ Below here is the example how you can use your logic as similar when you created
 - |-- [Select + Where Date Between](#select--where-date-between)
 - |-- [Select + Where + And](#select--where--and)
 - |-- [Select + Where + Or](#select--where--or)
+- |-- [Select + Where + Multiple Or](#select--where--multiple-or)
 - |-- [Select + Where + Or + Order By](#select--where--or--order-by)
 - |-- [Select + Where + Or + Order By + Limit](#select--where--or--order-by--limit)
 - |-- [Select + Where + Or + Order By + Limit + Offset](#select--where--or--order-by--limit--offset)
@@ -165,6 +166,36 @@ FROM data2
 WHERE address LIKE '%u%' 
 OR address = 'solo';
 ```
+
+> [Back to top](#table-of-contents)
+
+#### Select + Where + Multiple Or
+```javascript
+var data = nosql.set(data2)
+  .select(['id','address','email'])
+  .begin()
+  .where('address','like','u')
+  .or()
+  .where('address','===','solo')
+  .or()
+  .where('email','like','@')
+  .end()
+  .distinct()
+  .exec();
+console.log(data);
+```
+similar in SQL Query
+```sql
+SELECT id, address 
+FROM data2 
+WHERE address LIKE '%u%' 
+OR address = 'solo'
+OR email LIKE '%@%';
+```
+
+Note:
+- Multiple OR in many different field could lead you many duplicate data result so you have to use `.distinct()`.
+- In above example is case sensitive, to make case insensitive you have to set false. Ex: `.where('address','like','u', false)` 
 
 > [Back to top](#table-of-contents)
 

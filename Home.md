@@ -102,6 +102,7 @@ nosql.promisify((builder) => {return builder}).then((table) => {
 - `.begin()` - Beginning to build query with condition OR.
 - `.or()` - Add new OR condition.
 - `.end()` -  Ending of build query with condition OR.
+- `.distinct(fieldName='')` - Remove duplicate data. [+ **v1.10.0**]
 - `.clean()` - Cleanup data table and all temporary object.
 - `.join(name,data)` - Join two data table.
 - `.merge(a,b)` - Merge two data table.

@@ -156,6 +156,7 @@ Example:
 |`<`          |Less than|
 |`<=`         |Less than or equal|
 |`IN`         |Checks if the value is within an array or object| [+ **v1.4.0**]
+|`NOTIN`      |Checks if the value is not within an array or object| [+ **v1.11.0**]
 |`NOT`        |Not Equals (same as `!=`)|
 |`LIKE`       |Search the value|
 |`NOT LIKE`   |Search the value (opposite)|

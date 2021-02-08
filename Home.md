@@ -45,7 +45,7 @@ $ npm install fly-json-odm
 <script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1/dist/flyjson.min.js"></script>
 
 <!-- Get patch fixes within a minor version -->
-<script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1.10/dist/flyjson.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1.11/dist/flyjson.min.js"></script>
 
 <!-- Get a specific version -->
 <!-- Recommended for production sites! -->

@@ -19,7 +19,7 @@ Note:
 - [2. benchmark-async.js](#2-benchmark-asyncjs)
 - [3. benchmark-sync.js [Shallow Mode]](#3-benchmark-syncjs-shallow-mode)
 - [4. benchmark-async.js [Shallow Mode]](#4-benchmark-asyncjs-shallow-mode)
-- [5. Benchmark in Browser](https://www.measurethat.net/Benchmarks/Show/10592/1/fly-json-odm---1103)
+- [5. Benchmark in Browser](https://www.measurethat.net/Benchmarks/Show/10592/2/fly-json-odm---1120)
 
 #### 1. benchmark-sync.js
 ```javascript

@@ -173,7 +173,7 @@ Example:
 > [Back to top](#table-of-contents)
 
 ### Minimum Requirement
-- NodeJS v10
+- Tested with NodeJS v10, but actually will work too for NodeJS v6.
 - [Browser as they support ES5](https://caniuse.com/#search=es5)
 
 > [Back to top](#table-of-contents)

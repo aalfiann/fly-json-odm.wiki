@@ -25,7 +25,7 @@ Here is the reason why you should use `fly-json-odm` :
 - Manipulation dom table with json.
 - API Gateway for microservices.
 - Very fast to handle big data, see [benchmark](https://github.com/aalfiann/fly-json-odm/wiki/Benchmark).
-- Lightweight to use in browser (minified and gzipped size only **4.8 kB**).
+- Lightweight to use in browser (minified and gzipped size only **5 kB**).
 - Browser version use ES5 Standard ([support for old browser](https://caniuse.com/#search=es5)).
 
 > [Back to top](#table-of-contents)

@@ -25,6 +25,7 @@ For more detail please see [Comparison Operators](https://github.com/aalfiann/fl
 - |-- [Join Merge Two Data Table](#join-merge-two-data-table)
 - |-- [Join Merge Multiple Data Table](#join-merge-multiple-data-table)
 - |-- [Join On Two Data Table](#join-on-two-data-table)
+- |-- [Join On Two Data Table as Array](#join-on-two-data-table-as-array)
 - |-- [Join On Multiple Data Table](#join-on-multiple-data-table)
 - |-- [Join On Multiple Nested Data Table](#join-on-multiple-nested-data-table)
 
@@ -377,6 +378,18 @@ console.log(data);
 var data = nosql.set(data1).join('profile',data2).on('user_id','id').exec();
 console.log(data);
 ```
+
+> [Back to top](#table-of-contents)
+
+
+#### Join On Two Data Table As Array
+```javascript
+var data = nosql.set(data1).join('profile',data2,false,false).on('user_id','id').exec();
+console.log(data);
+```
+**Note:**  
+- See at `.join('profile', data2, false, false)`, the third argument is false which mean the joined data will return as array  
+  and the fourth argument is false which mean the joined data array will be filtered by value as case incensitive (fourth argument is work for array only). `
 
 > [Back to top](#table-of-contents)
 

@@ -427,11 +427,11 @@ console.log(data);
 
 #### Join On Two Data Table As Array
 ```javascript
-var data = nosql.set(data1).join('profile',data2,false,false).on('user_id','id').exec();
+var data = nosql.set(data1).join('profile',data2).on('user_id','id',false,false).exec();
 console.log(data);
 ```
 **Note:**  
-- See at `.join('profile', data2, false, false)`, the third argument is false which mean the joined data will return as array and the fourth argument is false which mean the joined data array will be filtered by value as case incensitive (fourth argument is work for array only). `
+- See at `.on('user_id','id',false,false)`, the third argument is false which mean the joined data will return as array and the fourth argument is false which mean the joined data array will be filtered by value of `'user_id'` and `'id'` as case incensitive (fourth argument is work for array only). `
 
 > [Back to top](#table-of-contents)
 

@@ -45,11 +45,11 @@ $ npm install fly-json-odm
 <script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1/dist/flyjson.min.js"></script>
 
 <!-- Get patch fixes within a minor version -->
-<script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1.15/dist/flyjson.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1.16/dist/flyjson.min.js"></script>
 
 <!-- Get a specific version -->
 <!-- Recommended for production sites! -->
-<script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1.15.0/dist/flyjson.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1.16.0/dist/flyjson.min.js"></script>
 ```
 
 
@@ -106,7 +106,7 @@ nosql.promisify((builder) => {return builder}).then((table) => {
 - `.end()` -  Ending of build query with condition OR.
 - `.distinct(fieldName='')` - Remove duplicate data. [+ **v1.10.0**]
 - `.clean()` - Cleanup data table and all temporary object.
-- `.join(name,data)` - Join two data table.
+- `.join(name,data,nested=true,caseSensitive=true)` - Join two data table.
 - `.merge(a,b)` - Merge two data table.
 - `.on(a,b)` - Set indentifier to joining two data table.
 - `.orderBy(name,desc=false,primer)` - Sort data ascending or descending by key name (support primer function).

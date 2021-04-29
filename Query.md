@@ -432,6 +432,7 @@ console.log(data);
 ```
 **Note:**  
 - See at `.on('user_id','id',false,false)`, the third argument is false which mean the joined data will return as array and the fourth argument is false which mean the joined data array will be filtered by value of `'user_id'` and `'id'` as case incensitive (fourth argument is work for array only). `
+- Join as Array is added since version **1.16.0**.
 
 > [Back to top](#table-of-contents)
 

@@ -106,9 +106,9 @@ nosql.promisify((builder) => {return builder}).then((table) => {
 - `.end()` -  Ending of build query with condition OR.
 - `.distinct(fieldName='')` - Remove duplicate data. [+ **v1.10.0**]
 - `.clean()` - Cleanup data table and all temporary object.
-- `.join(name,data,nested=true,caseSensitive=true)` - Join two data table.
+- `.join(name,data)` - Join two data table.
 - `.merge(a,b)` - Merge two data table.
-- `.on(a,b)` - Set indentifier to joining two data table.
+- `.on(a,b,nested=true,caseSensitive=true)` - Set indentifier to joining two data table.
 - `.orderBy(name,desc=false,primer)` - Sort data ascending or descending by key name (support primer function).
 - `.groupBy(name,sumField=[])` - Grouping data or with sum field (sumfield is column name). [+ **v1.1.0**]
 - `.groupDetail(name,groupName='')` - Grouping data with detail nested. [+ **v1.1.0**]

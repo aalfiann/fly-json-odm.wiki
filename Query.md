@@ -10,6 +10,8 @@ For more detail please see [Comparison Operators](https://github.com/aalfiann/fl
 - |-- [Select + Where](#select--where)
 - |-- [Select + Where Between](#select--where-between)
 - |-- [Select + Where Date Between](#select--where-date-between)
+- |-- [Select + Where To Remove Empty Array](#select--where-to-remove-empty-array)
+- |-- [Select + Where To Remove Empty Object](#select--where-to-remove-empty-object)
 - |-- [Select + Where + And](#select--where--and)
 - |-- [Select + Where + Or](#select--where--or)
 - |-- [Select + Where + Multiple Or](#select--where--multiple-or)
@@ -71,6 +73,18 @@ var rangedata = [
     {id:6,name:'FFF',created:'2019-10-06 05:12:33'},
     {id:7,name:'GGG',created:'2019-10-07 06:02:03'}
 ];
+
+var dataEmptyArray = [
+  { id: 1, level: 'medium', group: [{ category: 'Arcade' }] },
+  { id: 3, level: 'hard', group: [] },
+  { id: 5, level: 'easy', group: [{ category: 'Strategy' }] }
+];
+
+var dataEmptyObject = [
+  { id: 1, level: 'medium', group: { category: 'Arcade' } },
+  { id: 3, level: 'hard', group: {} },
+  { id: 5, level: 'easy', group: { category: 'Strategy' } }
+];
 ```
 
 > [Back to top](#table-of-contents)
@@ -129,6 +143,35 @@ similar in SQL Query
 SELECT id, name, created 
 FROM rangedata 
 WHERE date(created) BETWEEN '2019-10-01' AND '2019-10-04';
+```
+
+> [Back to top](#table-of-contents)
+
+
+#### Select + Where to Remove Empty Array
+Sometimes we want to get rid of any empty array.
+```javascript
+var data = nosql.set(dataEmptyArray)
+  .select(['id','level','group'])
+  .where('created','function',function(value) {
+    return !nosql.isEmptyArray(value);
+  })
+  .exec();
+console.log(data);
+```
+
+> [Back to top](#table-of-contents)
+
+#### Select + Where to Remove Empty Object
+Sometimes we want to get rid of any empty object.
+```javascript
+var data = nosql.set(dataEmptyObject)
+  .select(['id','level','group'])
+  .where('created','function',function(value) {
+    return !nosql.isEmptyObject(value);
+  })
+  .exec();
+console.log(data);
 ```
 
 > [Back to top](#table-of-contents)

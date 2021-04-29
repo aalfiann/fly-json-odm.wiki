@@ -153,7 +153,7 @@ Sometimes we want to get rid of any empty array.
 ```javascript
 var data = nosql.set(dataEmptyArray)
   .select(['id','level','group'])
-  .where('created','function',function(value) {
+  .where('group','function',function(value) {
     return !nosql.isEmptyArray(value);
   })
   .exec();
@@ -167,7 +167,7 @@ Sometimes we want to get rid of any empty object.
 ```javascript
 var data = nosql.set(dataEmptyObject)
   .select(['id','level','group'])
-  .where('created','function',function(value) {
+  .where('group','function',function(value) {
     return !nosql.isEmptyObject(value);
   })
   .exec();

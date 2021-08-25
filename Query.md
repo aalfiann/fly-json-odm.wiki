@@ -30,6 +30,7 @@ For more detail please see [Comparison Operators](https://github.com/aalfiann/fl
 - |-- [Join On Two Data Table as Array](#join-on-two-data-table-as-array)
 - |-- [Join On Multiple Data Table](#join-on-multiple-data-table)
 - |-- [Join On Multiple Nested Data Table](#join-on-multiple-nested-data-table)
+- [Advanced Query](#advanced-query)
 
 ### Example Data
 Any queries below will use this example data json array.
@@ -453,5 +454,42 @@ console.log(data);
 ```
 **Note:**
 - JOIN in `fly-json-odm` will act like `LEFT JOIN` in SQL Query
+
+> [Back to top](#table-of-contents)
+
+
+### Advanced Query
+
+We know that our query is limited, so for advanced query, you have to create your own custom function.  
+Below here is the very common case for query searching in a quite bit complicated json array.
+
+```js
+const jsondata = [
+  { id: 1, level: 'medium', team: [{ name: 'Giant' }, { name: 'suneo' }, { name: 'nobita' }] },
+  { id: 3, level: 'hard', team: [{ name: 'giant2' }, { name: 'shizuka' }, { name: 'nobita' }] },
+  { id: 5, level: 'easy', team: [{ name: 'nobita' }, { name: '2suneo' }] }
+];
+
+// We want to search team with name 'giant'.
+// team value is an array with object, which is you can't just use IN LIKE or NOT IN LIKE.
+const search = 'giant';
+
+const nosql = new FlyJson();
+const data = nosql.set(jsondata)
+  .where('team', 'FUNCTION', function (value) {
+    let found = false;
+    for (let i = 0; i < value.length; i++) {
+      if (value[i].name.toString().toLowerCase().indexOf(search) !== -1) {
+        found = true;
+      }
+    }
+    return found;
+  })
+  .exec();
+```
+
+Note: 
+- You can not use `IN LIKE` or `NOT IN LIKE` query because that is not working if the array value is an object.
+- You can just use `IN LIKE` or `NOT IN LIKE` if the team is an array string or an object.
 
 > [Back to top](#table-of-contents)

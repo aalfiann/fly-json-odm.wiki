@@ -144,6 +144,13 @@ Example:
 - `.where('address','!=','jakarta')` - Case Sensitive
 - `.where('address','like','Jakarta',false)` - Case Insensitive.
 - `.where('address','regex',/[a-j]/)` - Support Regex.
+- Support custom Function for advanced use.
+  ```js
+  .where('name', 'FUNCTION', function (value) {
+    // example if we want to searching name for john doe
+    return (value.toLowerCase().indexOf('john doe') !== -1);
+  })
+  ```
 
 |Name				  |Details     |Version
 |---				  |---         |---|
@@ -156,14 +163,14 @@ Example:
 |`<`          |Less than|
 |`<=`         |Less than or equal|
 |`IN`         |Checks if the value is within an array or object| [+ **v1.4.0**]
-|`IN LIKE`    |Checks if the value is within an array or object| [+ **v1.17.0**]
+|`IN LIKE`    |Search the value is within an array or object| [+ **v1.17.0**]
 |`NOT IN`     |Checks if the value is not within an array or object| [+ **v1.11.0**]
-|`NOT IN LIKE`|Checks if the value is not within an array or object| [+ **v1.11.0**]
+|`NOT IN LIKE`|Search the value is not within an array or object| [+ **v1.17.0**]
 |`NOT`        |Not Equals (same as `!=`)|
 |`LIKE`       |Search the value|
 |`NOT LIKE`   |Search the value (opposite)|
 |`REGEX`      |Regex search| [+ **v1.2.0**]
-|`FUNC`       |Use function for advanced search (short)| [+ **v1.17.0**]
+|`FUNC`       |Use function for advanced search (short version)| [+ **v1.17.0**]
 |`FUNCTION`   |Use function for advanced search| [+ **v1.9.0**]
 
 > [Back to top](#table-of-contents)

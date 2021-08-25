@@ -25,7 +25,7 @@ Here is the reason why you should use `fly-json-odm` :
 - Manipulation dom table with json.
 - API Gateway for microservices.
 - Very fast to handle big data, see [benchmark](https://github.com/aalfiann/fly-json-odm/wiki/Benchmark).
-- Lightweight to use in browser (minified and gzipped size only **[3.7 kB](https://bundlephobia.com/result?p=fly-json-odm@1.16.0)**).
+- Lightweight to use in browser (minified and gzipped size only **[3.7 kB](https://bundlephobia.com/result?p=fly-json-odm@1.17.0)**).
 - Browser version use ES5 Standard ([support for old browser](https://caniuse.com/#search=es5)).
 
 > [Back to top](#table-of-contents)
@@ -45,11 +45,11 @@ $ npm install fly-json-odm
 <script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1/dist/flyjson.min.js"></script>
 
 <!-- Get patch fixes within a minor version -->
-<script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1.16/dist/flyjson.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1.17/dist/flyjson.min.js"></script>
 
 <!-- Get a specific version -->
 <!-- Recommended for production sites! -->
-<script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1.16.0/dist/flyjson.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1.17.0/dist/flyjson.min.js"></script>
 ```
 
 
@@ -156,11 +156,14 @@ Example:
 |`<`          |Less than|
 |`<=`         |Less than or equal|
 |`IN`         |Checks if the value is within an array or object| [+ **v1.4.0**]
-|`NOT IN`      |Checks if the value is not within an array or object| [+ **v1.11.0**]
+|`IN LIKE`    |Checks if the value is within an array or object| [+ **v1.17.0**]
+|`NOT IN`     |Checks if the value is not within an array or object| [+ **v1.11.0**]
+|`NOT IN LIKE`|Checks if the value is not within an array or object| [+ **v1.11.0**]
 |`NOT`        |Not Equals (same as `!=`)|
 |`LIKE`       |Search the value|
 |`NOT LIKE`   |Search the value (opposite)|
 |`REGEX`      |Regex search| [+ **v1.2.0**]
+|`FUNC`       |Use function for advanced search (short)| [+ **v1.17.0**]
 |`FUNCTION`   |Use function for advanced search| [+ **v1.9.0**]
 
 > [Back to top](#table-of-contents)

@@ -132,7 +132,7 @@ nosql.promisify((builder) => {return builder}).then((table) => {
 - `.safeStringify(value,[space])` - Safe JSON.stringify to avoid type error converting circular structure to json.
 - `.shallowClone(array)` - Clone an array (shallow).
 - `.deepClone(array)` - Very safe deep clone an array.
-- `.jsonTransform(data, map)` - For restructuring and performing operations on JSON. Please see [how to use jsonTransform](https://github.com/aalfiann/fly-json-odm/wiki/jsonTransform). [+ **v1.3.0**]
+- `.jsonTransform(data, map)` - For restructuring and performing operations on JSON. Please see [how to use jsonTransform](https://github.com/aalfiann/fly-json-odm/wiki/Transform). [+ **v1.3.0**]
 
 > [Back to top](#table-of-contents)
 

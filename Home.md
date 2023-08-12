@@ -18,12 +18,12 @@ Welcome to the `fly-json-odm` wiki!
 `fly-json-odm` is the ODM library to handle JSON on the fly like `NOSQL` does. You are able to make manipulation of JSON like ORM. For example is to do `Insert`, `Read`, `Update`, `Modify`, `Delete`, `Join`, `Query` and `Transform`.  
 
 Here is the reason why you should use `fly-json-odm` : 
-- Simply handle data table with json.
+- Simply handle data table with json object in memory.
 - Query json array with SQL Query logic.
 - Restructuring or make operations in json.
 - Manage memory storage cache.
 - Manipulation dom table with json.
-- API Gateway for microservices.
+- NodeJS, Browser and Typescript support.
 - Very fast to handle big data, see [benchmark](https://github.com/aalfiann/fly-json-odm/wiki/Benchmark).
 - Lightweight to use in browser (minified and gzipped size only **[3.7 kB](https://bundlephobia.com/result?p=fly-json-odm@1.17.0)**).
 - Browser version use ES5 Standard ([support for old browser](https://caniuse.com/#search=es5)).

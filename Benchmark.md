@@ -14,7 +14,7 @@ Note:
 
 TLDR;  
 Here is the benchmark to do queries with Fly Json ODM.  
-Most common queries with 1 millions object arrays.  
+Most common queries with 1 millions object arrays, tested in Real Browser.  
 ![Queries with Fly Json ODM](https://i.imgur.com/1R6r85O.png)
 
 ---

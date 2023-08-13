@@ -294,9 +294,17 @@ Result: [{"id":1000000,"name":"user_1000000"}]
 Total: 62ms
 ```
 
+
 > [Back to top](#table-of-contents)
+
+---
 
 #### 5. Benchmark in Real Browser
 Let's us benchmark Fly Json ODM in real browser with 1 millions array objects.
 - [FULL - Set the Table + Where (Deep and Shallow Mode)](https://www.measurethat.net/Benchmarks/Show/26760/0/fly-json-odm---1182)
 - [QUERIES ONLY - Where, Limit, Paginate, Order](https://www.measurethat.net/Benchmarks/Show/26762/1/fly-json-odm---1182---query-performance)
+
+
+> [Back to top](#table-of-contents)
+
+---

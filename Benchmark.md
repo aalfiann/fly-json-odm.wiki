@@ -12,6 +12,10 @@ Note:
 - This benchmark is only to look how fast query **WHERE** to find one data with `fly-json-odm`.
 - Shallow mode is **10x faster** and good for handle big data.
 
+TLDR;  
+Here is the benchmark to do queries with Fly Json ODM.  
+![Queries with Fly Json ODM](https://i.imgur.com/1R6r85O.png)
+
 ---
 
 ### Table of Contents
@@ -294,4 +298,4 @@ Total: 62ms
 #### 5. Benchmark in Real Browser
 Let's us benchmark Fly Json ODM in real browser with 1 millions array objects.
 - [FULL - Set the Table + Where (Deep and Shallow Mode)](https://www.measurethat.net/Benchmarks/Show/26760/0/fly-json-odm---1182)
-- [QUERY - Where, Limit, Paginate, Order](https://www.measurethat.net/Benchmarks/Show/26762/0/fly-json-odm---1182---query)
+- [QUERIES ONLY - Where, Limit, Paginate, Order](https://www.measurethat.net/Benchmarks/Show/26762/0/fly-json-odm---1182---query)

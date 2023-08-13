@@ -19,7 +19,7 @@ Note:
 - [2. benchmark-async.js](#2-benchmark-asyncjs)
 - [3. benchmark-sync.js [Shallow Mode]](#3-benchmark-syncjs-shallow-mode)
 - [4. benchmark-async.js [Shallow Mode]](#4-benchmark-asyncjs-shallow-mode)
-- [5. Benchmark in Browser](https://www.measurethat.net/Benchmarks/Show/10592/6/fly-json-odm---1160)
+- [5. Benchmark in Browser](#5-benchmark-in-real-browser)
 
 #### 1. benchmark-sync.js
 ```javascript
@@ -290,3 +290,8 @@ Total: 62ms
 ```
 
 > [Back to top](#table-of-contents)
+
+#### 5. Benchmark in Real Browser
+Let's us benchmark Fly Json ODM in real browser with 1 millions array objects.
+- [FULL - Set the Table + Where (Deep and Shallow Mode)](https://www.measurethat.net/Benchmarks/Show/26760/0/fly-json-odm---1182)
+- [QUERY - Where, Limit, Paginate, Order](https://www.measurethat.net/Benchmarks/Show/26762/0/fly-json-odm---1182---query)

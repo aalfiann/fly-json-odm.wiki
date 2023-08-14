@@ -303,7 +303,6 @@ Total: 62ms
 Let's us benchmark Fly Json ODM in real browser with 1 millions array objects.
 - [1Million - Set the Table + Where (Deep and Shallow Mode)](https://www.measurethat.net/Benchmarks/Show/26760/0/fly-json-odm---1182)
 - [10K - Set the Table + Where (Deep and Shallow Mode)](https://www.measurethat.net/Benchmarks/Show/26772/0/fly-json-odm---1182---medium-size)
-- [100 - Set the Table + Where (Deep and Shallow Mode)](https://www.measurethat.net/Benchmarks/Show/26772/0/fly-json-odm---1182---common-size)
 - [QUERIES ONLY - Where, Limit, Paginate, Order](https://www.measurethat.net/Benchmarks/Show/26762/1/fly-json-odm---1182---query-performance)
 
 

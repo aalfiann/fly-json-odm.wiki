@@ -3,6 +3,7 @@ Fuzzy search is the process of finding strings that approximately match a given 
 ## Usage
 - [Simple Example](#simple-example)
 - [Advanced Example](#advanced-example)
+- [API](#api)
 
 ### Simple Example
 ```js
@@ -73,6 +74,19 @@ const result = nosql
   }
 ]
 ```
+
+
+> [Back to top](#usage)
+---
+
+### API
+- `fuzzySearch(query='',keys=[],caseSensitive=false,sort=false)`  
+
+Description:
+- `query=''` is optional, it will show all data if user input as empty string.
+- `keys=[]` is an Array<string>, this is required for array object json or you will get empty result.
+- `caseSensitive=false` is optional, if you set it as `true`, it will bring your search more strict.
+- `sort=false` is optional, if you set it as `true`, it will sort the best match result at first ordered.
 
 
 > [Back to top](#usage)

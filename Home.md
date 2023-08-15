@@ -53,11 +53,11 @@ $ npm install fly-json-odm
 <script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1/dist/flyjson.min.js"></script>
 
 <!-- Get patch fixes within a minor version -->
-<script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1.19/dist/flyjson.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1.20/dist/flyjson.min.js"></script>
 
 <!-- Get a specific version -->
 <!-- Recommended for production sites! -->
-<script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1.19.0/dist/flyjson.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1.20.0/dist/flyjson.min.js"></script>
 ```
 
 
@@ -123,7 +123,7 @@ nosql.promisify((builder) => {return builder}).then((table) => {
 - `.skip(size)` - Skip data by size.
 - `.take(size)` - Take data by size.
 - `.paginate(page,page_size)` - Paginate data by page and page_size.
-- `.fuzzySearch(query='',keys=[],caseSensitive=false,sort=false)` - An advanced search like search engine does. Please see [Fuzzy Search](https://github.com/aalfiann/fly-json-odm/wiki/Fuzzy-Search). [+ **v1.19.0**]
+- `.fuzzySearch(query,keys,caseSensitive=false,sort=false)` - An advanced search like search engine does. Please see [Fuzzy Search](https://github.com/aalfiann/fly-json-odm/wiki/Fuzzy-Search). [+ **v1.19.0**]
 - `.exec()` - Return output of data table.
 - `.promisify(fn)` - Make asynchronous process with Promise.
 
@@ -142,15 +142,13 @@ nosql.promisify((builder) => {return builder}).then((table) => {
 - `.shallowClone(array)` - Clone an array (shallow).
 - `.deepClone(array)` - Very safe deep clone an array.
 - `.jsonTransform(data, map)` - For restructuring and performing operations on JSON. Please see [how to use jsonTransform](https://github.com/aalfiann/fly-json-odm/wiki/Transform). [+ **v1.3.0**]
+- `.fuzzy(haystack,query='',keys=[],caseSensitive=false,sort=false)` - An advanced search like search engine does. Please see [Fuzzy Search](https://github.com/aalfiann/fly-json-odm/wiki/Fuzzy-Search). [+ **v1.20.0**]
 
 > [Back to top](#table-of-contents)
 
 ---
 ### Mixin
 You can create your own function to work with fly-json-odm to extend its features.  
-
-**What is Mixin by definitions ?**  
-In [object-oriented programming languages](https://en.wikipedia.org/wiki/Object-oriented_programming_language), a mixin (or mix-in)[[1]](https://en.wikipedia.org/wiki/Mixin#cite_note-:0-1)[[2]](https://en.wikipedia.org/wiki/Mixin#cite_note-:1-2)[[3]](https://en.wikipedia.org/wiki/Mixin#cite_note-:2-3)[[4]](https://en.wikipedia.org/wiki/Mixin#cite_note-:3-4) is a [class](https://en.wikipedia.org/wiki/Class_(computer_science)) that contains methods for use by other classes without having to be the parent class of those other classes. How those other classes gain access to the mixin's methods depends on the language. Mixins are sometimes described as being "included" rather than "inherited".
 
 **How to use Mixin ?**  
 ```js

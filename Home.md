@@ -8,6 +8,7 @@ Welcome to the `fly-json-odm` wiki!
 - [Transform](https://github.com/aalfiann/fly-json-odm/wiki/Transform)
 - [Main Method](#main-method)
 - [Helper Method](#helper-method)
+- [Mixin](#mixin)
 - [Comparison Operators](#comparison-operators)
 - [Limitation](#limitation)
 - [Minimum Requirement](#minimum-requirement)
@@ -139,6 +140,41 @@ nosql.promisify((builder) => {return builder}).then((table) => {
 - `.shallowClone(array)` - Clone an array (shallow).
 - `.deepClone(array)` - Very safe deep clone an array.
 - `.jsonTransform(data, map)` - For restructuring and performing operations on JSON. Please see [how to use jsonTransform](https://github.com/aalfiann/fly-json-odm/wiki/Transform). [+ **v1.3.0**]
+
+> [Back to top](#table-of-contents)
+
+---
+### Mixin
+You can create your own function to work with fly-json-odm to extend its features.  
+
+**What is Mixin by definitions ?**  
+In [object-oriented programming languages](https://en.wikipedia.org/wiki/Object-oriented_programming_language), a mixin (or mix-in)[[1]](https://en.wikipedia.org/wiki/Mixin#cite_note-:0-1)[[2]](https://en.wikipedia.org/wiki/Mixin#cite_note-:1-2)[[3]](https://en.wikipedia.org/wiki/Mixin#cite_note-:2-3)[[4]](https://en.wikipedia.org/wiki/Mixin#cite_note-:3-4) is a [class](https://en.wikipedia.org/wiki/Class_(computer_science)) that contains methods for use by other classes without having to be the parent class of those other classes. How those other classes gain access to the mixin's methods depends on the language. Mixins are sometimes described as being "included" rather than "inherited".
+
+**How to use Mixin ?**  
+```js
+const data = [{ name: 'abc' }, { name: 'def' }];
+
+function removeFirstElement (self) {
+  // get current list from nosql
+  const data = self.list();
+  // remove first element
+  data.shift();
+  // return with this new modified data;
+  self.set(data);
+}
+
+const nosql = new FlyJson({
+  test: () => {
+    removeFirstElement(nosql);
+  }
+});
+
+// Now you can use your custom function "test()" inside fly-json-odm.
+const result = nosql.set(data).test().exec();
+
+// output
+[{ name: 'def' }]
+```
 
 > [Back to top](#table-of-contents)
 

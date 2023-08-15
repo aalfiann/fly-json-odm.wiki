@@ -66,7 +66,7 @@ const nosql = new FlyJson();
 const result = nosql
   .set(data)
   // you can use other fly-json-odm to filter the query before use fuzzySearch
-  //.where('country','==','us')
+  .where('country','IN','us')
   // user misspelling by typing "tzia" but fuzzy search did corrected it.
   .fuzzySearch('tzia', keys)
   // execute

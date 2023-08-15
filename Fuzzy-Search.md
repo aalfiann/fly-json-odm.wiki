@@ -1,7 +1,5 @@
 Fuzzy search is the process of finding strings that approximately match a given string. A fuzzy matching search algorithm will be able to find relevant strings even if your original string contains typo errors and misspellings.
 
-A fuzzy search is performed using a fuzzy matching algorithm, which returns a list of results based on likely relevance even though search argument words and spellings may not be an exact match.
-
 ## Usage
 - [Simple Example](#simple-example)
 

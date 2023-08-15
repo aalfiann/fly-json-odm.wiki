@@ -120,7 +120,7 @@ You can use `fuzzy` as function helper, but you can't use this function to chain
 - `keys=[]` is an Array<string>, this is optional for data array string or number but can be required for array object json or you will get empty result.
 - `caseSensitive=false` is optional, if you set it as `true`, it will bring your search more strict.
 - `sort=false` is optional, if you set it as `true`, it will sort the best match result at first ordered.
-- `return array<string|number|object>`
+- `return Array<string|number|object>`
 
 > [Back to top](#usage)
 ---

@@ -178,6 +178,8 @@ const result = nosql.set(data).test().exec();
 [{ name: 'def' }]
 ```
 
+Learn more, please see [Mixin Page](https://github.com/aalfiann/fly-json-odm/wiki/Mixin).
+
 > [Back to top](#table-of-contents)
 
 ---

@@ -29,6 +29,8 @@ Here is the reason why you should use `fly-json-odm` :
 - Restructuring or make operations in json.
 - Manage memory storage cache.
 - Manipulation dom table with json.
+- Fuzzy Search Support.
+- Flexible and Extendable with Mixin feature.
 - NodeJS, Browser and Typescript support.
 - Very fast to handle big data, see [benchmark](https://github.com/aalfiann/fly-json-odm/wiki/Benchmark).
 - Lightweight to use in browser (minified and gzipped size only **[4.4 kB](https://bundlephobia.com/result?p=fly-json-odm@1.19.0)**).

@@ -46,15 +46,24 @@ const result = nosql
 const data = [
   {
     persons: [
-      { firstname: 'Patricia', lastname: 'Millaruelo', country: 'us' },
-      { firstname: 'Itziar', lastname: 'Julia', country: 'us' }
-    ]
+      { firstname: 'Patricia', lastname: 'Millaruelo' },
+      { firstname: 'Itziar', lastname: 'Julia' }
+    ],
+    country: 'us'
   },
   {
     persons: [
-      { firstname: 'Alexandría', lastname: 'DCastillo', country: 'us' },
-      { firstname: 'Gayubas', lastname: 'Pumarola', country: 'jp' }
-    ]
+      { firstname: 'Alexandría', lastname: 'DCastillo' },
+      { firstname: 'Gayubas', lastname: 'Pumarola' }
+    ],
+    country: 'jp'
+  },
+  {
+    persons: [
+      { firstname: 'Ricardo', lastname: 'Piero' },
+      { firstname: 'Collina', lastname: 'Andreas' }
+    ],
+    country: 'us'
   }
 ];
 
@@ -66,7 +75,7 @@ const nosql = new FlyJson();
 const result = nosql
   .set(data)
   // you can use other fly-json-odm to filter the query before use fuzzySearch
-  .where('country','IN','us')
+  .where('country','=','us')
   // user misspelling by typing "tzia" but fuzzy search did corrected it.
   .fuzzySearch('tzia', keys)
   // execute
@@ -76,9 +85,10 @@ const result = nosql
 [
   {
     persons: [
-      { firstname: 'Patricia', lastname: 'Millaruelo', country: 'us' },
-      { firstname: 'Itziar', lastname: 'Julia', country: 'us' }
-    ]
+      { firstname: 'Patricia', lastname: 'Millaruelo' },
+      { firstname: 'Itziar', lastname: 'Julia' }
+    ],
+    country: 'us'
   }
 ]
 ```

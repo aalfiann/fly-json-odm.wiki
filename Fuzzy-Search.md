@@ -2,6 +2,7 @@ Fuzzy search is the process of finding strings that approximately match a given 
 
 ## Usage
 - [Simple Example](#simple-example)
+- [Advanced Example](#advanced-example)
 
 ### Simple Example
 ```js
@@ -35,6 +36,44 @@ const result = nosql
   }
 ]
 ```
+
+> [Back to top](#usage)
+---
+
+### Advanced Example
+```js
+const data = [
+  {
+    persons: [{ firstname: 'Patricia', lastname: 'Millaruelo' }, { firstname: 'Itziar', lastname: 'Julia' }]
+  },
+  {
+    persons: [{ firstname: 'Alexandría', lastname: 'DCastillo' }, { firstname: 'Gayubas', lastname: 'Pumarola' }]
+  }
+];
+
+// Keys is like indexes and required for best result and performance.
+// you are able to set indexes even in child element json
+const keys = ['persons.firstname'];
+
+const nosql = new FlyJson();
+const result = nosql
+  .set(data)
+  // user misspelling by typing "tzia" but fuzzy search did corrected it.
+  .fuzzySearch('tzia', keys)
+  // execute
+  .exec();
+
+// output result
+[
+  {
+    persons: [
+      { firstname: 'Patricia', lastname: 'Millaruelo' },
+      { firstname: 'Itziar', lastname: 'Julia' }
+    ]
+  }
+]
+```
+
 
 > [Back to top](#usage)
 ---

@@ -5,9 +5,11 @@ In [object-oriented programming languages](https://en.wikipedia.org/wiki/Object-
 
 ## Usage
 - [Basic Example](#basic-example)
-- [Advanced Example](#advanced-example)
+- [Multiple Function Example](#multiple-function-example)
+- [Passing Parameter Example](#passing-parameter-example)
 
 ### Basic Example
+Create a simple test() function and then inject it to fly-json-odm.
 ```js
 const data = [{ name: 'abc' }, { name: 'def' }];
 
@@ -39,7 +41,8 @@ const result = nosql.set(data).test().exec();
 
 ---
 
-### Advanced Example
+### Multiple Function Example
+Create multiple function and then inject it.
 ```js
 const data = [{ name: 'abc' }, { name: 'def' }];
 
@@ -76,6 +79,32 @@ const result = nosql.set(data)
 
 // output result
 [{ name: 'abc' }, { name: 'foo' }, { name: 'bar' }]
+```
+
+> [Back to top](#usage)
+
+---
+
+### Passing Parameter Example
+Create custom function with parameter and then inject it.
+
+```js
+const data = [{ name: 'abc' }, { name: 'def' }];
+
+function modifyData (nosql, name) {
+  nosql.set([{ name: 'new user: ' + name }]);
+}
+
+const nosql = new FlyJson({
+  list: (name) => {
+    modifyData(nosql, name);
+  }
+});
+
+const result = nosql.set(data).where('name', 'abc').list('bar').exec();
+
+// output result
+[{ name: 'new user: bar' }]
 ```
 
 > [Back to top](#usage)

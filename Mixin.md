@@ -34,3 +34,50 @@ const result = nosql.set(data).test().exec();
 // output result
 [{ name: 'def' }]
 ```
+
+> [Back to top](#usage)
+
+---
+
+### Advanced Example
+```js
+const data = [{ name: 'abc' }, { name: 'def' }];
+
+function foo (nosql) {
+  const newdt = nosql.list();
+  newdt.push({ name: 'foo' });
+  nosql.set(newdt);
+}
+
+function bar (nosql) {
+  const newdt = nosql.list();
+  newdt.push({ name: 'bar' });
+  nosql.set(newdt);
+}
+
+const nosql = new FlyJson({
+  foo: () => {
+    foo(nosql);
+  },
+  bar: () => {
+    bar(nosql);
+  }
+});
+
+const result = nosql.set(data)
+  // look for name abc
+  .where('name', 'abc')
+  // add foo
+  .foo()
+  // add bar
+  .bar()
+  // execute
+  .exec();
+
+// output result
+[{ name: 'abc' }, { name: 'foo' }, { name: 'bar' }]
+```
+
+> [Back to top](#usage)
+
+---

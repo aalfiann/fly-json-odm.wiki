@@ -30,7 +30,7 @@ Here is the reason why you should use `fly-json-odm` :
 - Manipulation dom table with json.
 - NodeJS, Browser and Typescript support.
 - Very fast to handle big data, see [benchmark](https://github.com/aalfiann/fly-json-odm/wiki/Benchmark).
-- Lightweight to use in browser (minified and gzipped size only **[3.7 kB](https://bundlephobia.com/result?p=fly-json-odm@1.18.2)**).
+- Lightweight to use in browser (minified and gzipped size only **[4.4 kB](https://bundlephobia.com/result?p=fly-json-odm@1.19.0)**).
 - Browser version use ES5 Standard ([support for old browser](https://caniuse.com/#search=es5)).
 
 > [Back to top](#table-of-contents)
@@ -50,11 +50,11 @@ $ npm install fly-json-odm
 <script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1/dist/flyjson.min.js"></script>
 
 <!-- Get patch fixes within a minor version -->
-<script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1.18/dist/flyjson.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1.19/dist/flyjson.min.js"></script>
 
 <!-- Get a specific version -->
 <!-- Recommended for production sites! -->
-<script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1.18.2/dist/flyjson.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1.19.0/dist/flyjson.min.js"></script>
 ```
 
 

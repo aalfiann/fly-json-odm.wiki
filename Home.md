@@ -164,7 +164,9 @@ function removeFirstElement (self) {
 }
 
 const nosql = new FlyJson({
+  // inject a new "test()" function
   test: () => {
+    // which is execute your custom function above
     removeFirstElement(nosql);
   }
 });

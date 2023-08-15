@@ -18,6 +18,7 @@ const data = [
   }
 ];
 
+// Keys is like indexes and required for best result and performance.
 const keys = ['name'];
 
 const nosql = new FlyJson();

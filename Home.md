@@ -19,7 +19,7 @@ Welcome to the `fly-json-odm` wiki!
 TLDR;  
 Here is the benchmark to do queries with Fly Json ODM.  
 Most common queries with 1 million object arrays, tested in Real Browser.  
-![Queries with Fly Json ODM](https://i.imgur.com/ddECKtc.png)  
+![Queries with Fly Json ODM](https://i.imgur.com/sT4sR4q.png)  
 
 `fly-json-odm` is the ODM library to handle JSON on the fly like `NOSQL` does. You are able to make manipulation of JSON like ORM. For example is to do `Insert`, `Read`, `Update`, `Modify`, `Delete`, `Join`, `Query` and `Transform`.  
 

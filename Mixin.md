@@ -96,12 +96,21 @@ function modifyData (nosql, name) {
 }
 
 const nosql = new FlyJson({
+  // "list()" function is a built-in function that exist as default in fly-json-odm,
+  // but we could replace it with our custom function
   list: (name) => {
     modifyData(nosql, name);
   }
 });
 
-const result = nosql.set(data).where('name', 'abc').list('bar').exec();
+const result = nosql
+  .set(data)
+  // look for name abc
+  .where('name', 'abc')
+  // we replace the built-in function "list()" with our custom new "list(name)" function
+  .list('bar')
+  // execute
+  .exec();
 
 // output result
 [{ name: 'new user: bar' }]

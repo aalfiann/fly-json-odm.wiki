@@ -109,6 +109,8 @@ You can use `fuzzySearch` to chaining with other fly-json-odm method. This funct
 - `sort=false` is optional, if you set it as `true`, it will sort the best match result at first ordered.
 - `return this`
 
+You can find more example about `fuzzySearch()` at [here](https://github.com/aalfiann/fly-json-odm/blob/master/test/fuzzy-search.js)
+
 ---
 
 2. `fuzzy(haystack,query='',keys=[],caseSensitive=false,sort=false)`  
@@ -121,6 +123,8 @@ You can use `fuzzy` as function helper, but you can't use this function to chain
 - `caseSensitive=false` is optional, if you set it as `true`, it will bring your search more strict.
 - `sort=false` is optional, if you set it as `true`, it will sort the best match result at first ordered.
 - `return Array<string|number|object>`
+
+You can find more example about `fuzzy()` at [here](https://github.com/aalfiann/fly-json-odm/blob/master/test/fuzzy-helper.js)
 
 > [Back to top](#usage)
 ---

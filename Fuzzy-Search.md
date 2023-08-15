@@ -98,14 +98,29 @@ const result = nosql
 ---
 
 ### API
-- `fuzzySearch(query='',keys=[],caseSensitive=false,sort=false)`  
 
-Description:
-- `query=''` is optional, it will show all data if user input as empty string.
-- `keys=[]` is an Array<string>, this is required for array object json or you will get empty result.
+1. `fuzzySearch(query='',keys=[],caseSensitive=false,sort=false)`  
+
+Description:  
+You can use fuzzySearch to chaining with other fly-json-odm method.
+- `query` is required, this is a query to search. It will show all data if user input as empty string.
+- `keys` is an Array<string> and required, this is a field name in list.
 - `caseSensitive=false` is optional, if you set it as `true`, it will bring your search more strict.
 - `sort=false` is optional, if you set it as `true`, it will sort the best match result at first ordered.
+- `return this`
 
+---
+
+2. `fuzzy(haystack,query='',keys=[],caseSensitive=false,sort=false)`  
+
+Description:  
+You can use `fuzzy` as function helper, You can't use this function to chaining with other fly-json-odm.
+- `haystack` is required, this is the list data which is could be an array string, number or object.
+- `query=''` is optional, this is a query to search. It will show all data if user input as empty string.
+- `keys=[]` is an Array<string>, this is optional for data array string or number but can be required for array object json or you will get empty result.
+- `caseSensitive=false` is optional, if you set it as `true`, it will bring your search more strict.
+- `sort=false` is optional, if you set it as `true`, it will sort the best match result at first ordered.
+- `return array<string|number|object>`
 
 > [Back to top](#usage)
 ---

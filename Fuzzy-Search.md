@@ -52,7 +52,7 @@ const data = [
 ];
 
 // Keys is like indexes and required for best result and performance.
-// you are able to set indexes even in child element json
+// you are able to set indexes even in child object or array element json
 const keys = ['persons.firstname'];
 
 const nosql = new FlyJson();

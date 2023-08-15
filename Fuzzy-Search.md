@@ -45,10 +45,16 @@ const result = nosql
 ```js
 const data = [
   {
-    persons: [{ firstname: 'Patricia', lastname: 'Millaruelo', country: 'us' }, { firstname: 'Itziar', lastname: 'Julia', country: 'us' }]
+    persons: [
+      { firstname: 'Patricia', lastname: 'Millaruelo', country: 'us' },
+      { firstname: 'Itziar', lastname: 'Julia', country: 'us' }
+    ]
   },
   {
-    persons: [{ firstname: 'Alexandría', lastname: 'DCastillo', country: 'us' }, { firstname: 'Gayubas', lastname: 'Pumarola', country: 'jp' }]
+    persons: [
+      { firstname: 'Alexandría', lastname: 'DCastillo', country: 'us' },
+      { firstname: 'Gayubas', lastname: 'Pumarola', country: 'jp' }
+    ]
   }
 ];
 

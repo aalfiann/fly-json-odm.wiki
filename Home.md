@@ -120,7 +120,7 @@ nosql.promisify((builder) => {return builder}).then((table) => {
 - `.skip(size)` - Skip data by size.
 - `.take(size)` - Take data by size.
 - `.paginate(page,page_size)` - Paginate data by page and page_size.
-- `.fuzzySearch(query='',keys=[],caseSensitive=false,sort=false)` - Fuzzy Search is an ability to search like search engine does. [+ **v1.19.0**]
+- `.fuzzySearch(query='',keys=[],caseSensitive=false,sort=false)` - An advanced search like search engine does. [+ **v1.19.0**]
 - `.exec()` - Return output of data table.
 - `.promisify(fn)` - Make asynchronous process with Promise.
 

@@ -30,7 +30,8 @@ const nosql = new FlyJson({
   }
 });
 
-// Now you can use your custom function "test()" inside fly-json-odm.
+// Now your custom function "test()" already injected inside fly-json-odm class.
+// You can use it for now or later. 
 const result = nosql.set(data).test().exec();
 
 // output result

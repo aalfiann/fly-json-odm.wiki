@@ -137,7 +137,7 @@ nosql.promisify((builder) => {return builder}).then((table) => {
 - `.isEmpty(value)` - Determine value is empty.
 - `.isEmptyArray(value)` - Determine value is empty and array.
 - `.isEmptyObject(value)` - Determine object value is empty.
-- `.fastCheckArrayObject(value)` - Determine value is an array object.
+- `.fastCheckArrayObject(value)` - Determine value is an array object. [+ **v1.21.0**]
 - `.blockingTest(ms=1000)` - Blocking execution of code for asynchronous test.
 - `.foreach()` - Foreach for an array or object. [+ **v1.3.0**]
 - `.safeStringify(value,[space])` - Safe JSON.stringify to avoid type error converting circular structure to json.

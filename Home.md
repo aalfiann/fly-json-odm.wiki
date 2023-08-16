@@ -149,42 +149,6 @@ nosql.promisify((builder) => {return builder}).then((table) => {
 > [Back to top](#table-of-contents)
 
 ---
-### Mixin
-You can create your own function to work with fly-json-odm to extend its features.  
-
-**How to use Mixin ?**  
-```js
-const data = [{ name: 'abc' }, { name: 'def' }];
-
-function removeFirstElement (self) {
-  // get current list from nosql
-  const data = self.list();
-  // remove first element
-  data.shift();
-  // return with this new modified data;
-  self.set(data);
-}
-
-const nosql = new FlyJson({
-  // inject a new "test()" function
-  test: () => {
-    // which is execute your custom function above
-    removeFirstElement(nosql);
-  }
-});
-
-// Now you can use your custom function "test()" inside fly-json-odm.
-const result = nosql.set(data).test().exec();
-
-// output
-[{ name: 'def' }]
-```
-
-Learn more, please see [Mixin Page](https://github.com/aalfiann/fly-json-odm/wiki/Mixin).
-
-> [Back to top](#table-of-contents)
-
----
 ### Comparison Operators
 Here is the comparison operator to use with `.where(...args)`.  
 Example:  

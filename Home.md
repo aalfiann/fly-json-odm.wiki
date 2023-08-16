@@ -19,7 +19,7 @@ Welcome to the `fly-json-odm` wiki!
 TLDR;  
 Here is the benchmark to do queries with Fly Json ODM.  
 Most common queries with 1 million object arrays, tested in Real Browser.  
-![Queries with Fly Json ODM](https://i.imgur.com/ALePnMI.png)  
+![Queries with Fly Json ODM](https://i.imgur.com/zTY2OCk.png)  
 
 `fly-json-odm` is the ODM library to handle JSON on the fly like `NOSQL` does. You are able to make manipulation of JSON like ORM. For example is to do `Insert`, `Read`, `Update`, `Modify`, `Delete`, `Join`, `Query` and `Transform`.  
 
@@ -33,7 +33,7 @@ Here is the reason why you should use `fly-json-odm` :
 - Flexible and Extendable with Mixin feature.
 - NodeJS, Browser and Typescript support.
 - Very fast to handle big data, see [benchmark](https://github.com/aalfiann/fly-json-odm/wiki/Benchmark).
-- Lightweight to use in browser (minified and gzipped size only **[4.4 kB](https://bundlephobia.com/result?p=fly-json-odm@1.20.0)**).
+- Lightweight to use in browser (minified and gzipped size only **[4.4 kB](https://bundlephobia.com/result?p=fly-json-odm@1.21.0)**).
 - Browser version use ES5 Standard ([support for old browser](https://caniuse.com/#search=es5)).
 
 > [Back to top](#table-of-contents)

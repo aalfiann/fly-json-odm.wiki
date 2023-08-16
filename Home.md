@@ -33,7 +33,7 @@ Here is the reason why you should use `fly-json-odm` :
 - Flexible and Extendable with Mixin feature.
 - NodeJS, Browser and Typescript support.
 - Very fast to handle big data, see [benchmark](https://github.com/aalfiann/fly-json-odm/wiki/Benchmark).
-- Lightweight to use in browser (minified and gzipped size only **[4.4 kB](https://bundlephobia.com/result?p=fly-json-odm@1.21.0)**).
+- Lightweight to use in browser (minified and gzipped size only **[4.5 kB](https://bundlephobia.com/result?p=fly-json-odm@1.21.0)**).
 - Browser version use ES5 Standard ([support for old browser](https://caniuse.com/#search=es5)).
 
 > [Back to top](#table-of-contents)
@@ -53,11 +53,11 @@ $ npm install fly-json-odm
 <script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1/dist/flyjson.min.js"></script>
 
 <!-- Get patch fixes within a minor version -->
-<script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1.20/dist/flyjson.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1.21/dist/flyjson.min.js"></script>
 
 <!-- Get a specific version -->
 <!-- Recommended for production sites! -->
-<script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1.20.0/dist/flyjson.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fly-json-odm@1.21.0/dist/flyjson.min.js"></script>
 ```
 
 
@@ -137,6 +137,7 @@ nosql.promisify((builder) => {return builder}).then((table) => {
 - `.isEmpty(value)` - Determine value is empty.
 - `.isEmptyArray(value)` - Determine value is empty and array.
 - `.isEmptyObject(value)` - Determine object value is empty.
+- `.fastCheckArrayObject(value)` - Determine value is an array object.
 - `.blockingTest(ms=1000)` - Blocking execution of code for asynchronous test.
 - `.foreach()` - Foreach for an array or object. [+ **v1.3.0**]
 - `.safeStringify(value,[space])` - Safe JSON.stringify to avoid type error converting circular structure to json.

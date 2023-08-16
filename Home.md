@@ -8,7 +8,7 @@ Welcome to the `fly-json-odm` wiki!
 - [Transform](https://github.com/aalfiann/fly-json-odm/wiki/Transform)
 - [Main Method](#main-method)
 - [Helper Method](#helper-method)
-- [Mixin](#mixin)
+- [Mixin](https://github.com/aalfiann/fly-json-odm/wiki#mixin)
 - [Comparison Operators](#comparison-operators)
 - [Limitation](#limitation)
 - [Minimum Requirement](#minimum-requirement)

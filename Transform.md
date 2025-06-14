@@ -87,7 +87,7 @@ var result = nosql.jsonTransform(data, map).make();
 console.log(result);
 ```
 
-or asynchronously
+or asynchronously (callback style)
 ```javascript
 nosql.promisify((builder) => {return builder}).then((table) => {
   var result = table.jsonTransform(data, map).make();
@@ -95,7 +95,7 @@ nosql.promisify((builder) => {return builder}).then((table) => {
 });
 ```
 
-or async await
+or asynchronously (async/await style)
 ```javascript
 const result = await nosql.promisify((builder) => {return builder}).then((table) => {
   return table.jsonTransform(data, map).make();

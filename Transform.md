@@ -86,12 +86,22 @@ Run it synchronously
 var result = nosql.jsonTransform(data, map).make();
 console.log(result);
 ```
-... or asynchronously
+
+or asynchronously
 ```javascript
 nosql.promisify((builder) => {return builder}).then((table) => {
   var result = table.jsonTransform(data, map).make();
   console.log(result);
 });
+```
+
+or async await
+```javascript
+const result = await nosql.promisify((builder) => {return builder}).then((table) => {
+  return table.jsonTransform(data, map).make();
+});
+
+console.log(result);
 ```
 
 The expected output.
